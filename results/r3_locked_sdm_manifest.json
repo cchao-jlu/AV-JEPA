@@ -1,0 +1,24 @@
+{
+  "architecture": "SDM-Conformal (Subspace-Decoupled Mondrian Conformal Forensics)",
+  "trainable_neural_parameters": 0,
+  "synthetic_weights_or_thresholds": 0,
+  "stratum_gates_from_talkvid_fit": {
+    "tau_area_q15": 0.034773,
+    "tau_vpan_q85": 0.129732,
+    "tau_crop_q998": 0.22643
+  },
+  "calibration_split_sizes": {
+    "mix_cal_total": 500,
+    "stratum_0_open_handheld": 314,
+    "stratum_1_stationary_portrait": 171,
+    "stratum_2_tight_crop_talk_ref": 250
+  },
+  "universal_conformal_tau95": 1.644854,
+  "single_score_s0_tau95": 1.219549,
+  "calibration_tables_sha256": "e96ed0219a9d452b9ca37400e19f4ce9bb1833095bf27c1805577f140cf92b6b",
+  "git_head": "standalone_workspace",
+  "locked_utc_timestamp": "2026-11-20T09:08:51Z",
+  "prior_touch_on_fakeavceleb_new960": false,
+  "prior_touch_on_heldout_vggsound_400": false,
+  "manifest_sha256": "53805e698e73495e1033c67c233f31820cb108763cdf53ed7e71b51f5158b6f6"
+}

@@ -1,0 +1,317 @@
+{
+  "n_params": 1670144,
+  "quantiles": {
+    "tau_area": 0.034772831946611404,
+    "tau_med": 0.10898236930370331,
+    "tau_crop": 0.22642968595027924,
+    "tau_vpan": 0.12973155081272125,
+    "tau_vp99": 0.4972376525402069
+  },
+  "variants": {
+    "0_SingleEnv_HM_1Sided_NoVG": {
+      "mvad": {
+        "auroc": 73.9,
+        "ap": 86.13,
+        "eer": 34.17,
+        "tpr5": 25.27,
+        "tpr1": 14.43,
+        "F-F": 80.28,
+        "R-F": 78.59,
+        "F-R": 53.17
+      },
+      "crf23": {
+        "auroc": 68.3,
+        "ap": 86.96,
+        "eer": 38.75,
+        "tpr5": 21.16,
+        "tpr1": 2.25,
+        "F-F": 77.35,
+        "R-F": 70.28,
+        "F-R": 45.2
+      },
+      "homol_tv_vs_FR": 61.09,
+      "camera_pan": {
+        "clean": 56.88,
+        "pan2d": 41.25,
+        "dibr3d": 34.43
+      },
+      "fakeav_new960": {
+        "auroc": 62.78,
+        "ap": 81.91,
+        "eer": 41.67,
+        "tpr5": 8.61,
+        "tpr1": 5.83,
+        "F-F": 61.42,
+        "R-F": 70.9,
+        "F-R": 56.04
+      },
+      "mavos_dd_1000": {
+        "auroc": 49.04,
+        "per_generator": {
+          "MAVOS_echomimic": 39.01,
+          "MAVOS_freevc": 59.27,
+          "MAVOS_inswapper": 45.81,
+          "MAVOS_liveportrait": 55.95,
+          "MAVOS_memo": 45.16
+        }
+      },
+      "unseen2026_vs_ugc500": 90.61,
+      "unseen2026_vs_vgg400": 70.75,
+      "real_fpr_at_tau95": {
+        "mvad_ugc_500": 3.2,
+        "crf23_real_240": 6.25,
+        "talkvid_300": 0.0,
+        "humoset_200": 0.5,
+        "lavdf_test80": 0.0,
+        "fakeav_new240": 0.0,
+        "mavos_real300": 0.0,
+        "vggsound_400": 19.5,
+        "pan2d_real100": 0.0
+      }
+    },
+    "1_SP_CTF_3B_1Sided": {
+      "mvad": {
+        "auroc": 76.18,
+        "ap": 84.4,
+        "eer": 30.01,
+        "tpr5": 13.17,
+        "tpr1": 2.51,
+        "F-F": 74.94,
+        "R-F": 76.5,
+        "F-R": 78.36
+      },
+      "crf23": {
+        "auroc": 72.3,
+        "ap": 87.19,
+        "eer": 33.33,
+        "tpr5": 16.14,
+        "tpr1": 2.38,
+        "F-F": 73.35,
+        "R-F": 69.82,
+        "F-R": 73.67
+      },
+      "homol_tv_vs_FR": 71.45,
+      "camera_pan": {
+        "clean": 78.79,
+        "pan2d": 54.3,
+        "dibr3d": 50.14
+      },
+      "fakeav_new960": {
+        "auroc": 58.15,
+        "ap": 78.73,
+        "eer": 44.17,
+        "tpr5": 4.03,
+        "tpr1": 1.25,
+        "F-F": 62.58,
+        "R-F": 52.32,
+        "F-R": 59.54
+      },
+      "mavos_dd_1000": {
+        "auroc": 34.77,
+        "per_generator": {
+          "MAVOS_echomimic": 4.33,
+          "MAVOS_freevc": 52.66,
+          "MAVOS_inswapper": 44.52,
+          "MAVOS_liveportrait": 48.69,
+          "MAVOS_memo": 23.67
+        }
+      },
+      "unseen2026_vs_ugc500": 84.57,
+      "unseen2026_vs_vgg400": 54.28,
+      "real_fpr_at_tau95": {
+        "mvad_ugc_500": 4.0,
+        "crf23_real_240": 2.92,
+        "talkvid_300": 2.0,
+        "humoset_200": 6.5,
+        "lavdf_test80": 6.25,
+        "fakeav_new240": 0.0,
+        "mavos_real300": 3.0,
+        "vggsound_400": 9.0,
+        "pan2d_real100": 2.0
+      }
+    },
+    "2_SP_CTF_3B_DeadZone": {
+      "mvad": {
+        "auroc": 75.62,
+        "ap": 84.18,
+        "eer": 30.2,
+        "tpr5": 13.17,
+        "tpr1": 2.51,
+        "F-F": 75.08,
+        "R-F": 76.49,
+        "F-R": 75.48
+      },
+      "crf23": {
+        "auroc": 71.88,
+        "ap": 87.07,
+        "eer": 33.67,
+        "tpr5": 16.27,
+        "tpr1": 2.38,
+        "F-F": 73.44,
+        "R-F": 69.7,
+        "F-R": 71.67
+      },
+      "homol_tv_vs_FR": 67.27,
+      "camera_pan": {
+        "clean": 76.11,
+        "pan2d": 50.1,
+        "dibr3d": 46.08
+      },
+      "fakeav_new960": {
+        "auroc": 47.76,
+        "ap": 74.18,
+        "eer": 50.35,
+        "tpr5": 4.44,
+        "tpr1": 0.42,
+        "F-F": 50.69,
+        "R-F": 44.23,
+        "F-R": 48.37
+      },
+      "mavos_dd_1000": {
+        "auroc": 47.83,
+        "per_generator": {
+          "MAVOS_echomimic": 53.7,
+          "MAVOS_freevc": 52.8,
+          "MAVOS_inswapper": 44.75,
+          "MAVOS_liveportrait": 48.23,
+          "MAVOS_memo": 39.65
+        }
+      },
+      "unseen2026_vs_ugc500": 84.2,
+      "unseen2026_vs_vgg400": 54.12,
+      "real_fpr_at_tau95": {
+        "mvad_ugc_500": 4.2,
+        "crf23_real_240": 2.92,
+        "talkvid_300": 2.0,
+        "humoset_200": 6.5,
+        "lavdf_test80": 6.25,
+        "fakeav_new240": 0.0,
+        "mavos_real300": 3.0,
+        "vggsound_400": 9.0,
+        "pan2d_real100": 2.0
+      }
+    },
+    "3_SP_CTF_Full_1Sided": {
+      "mvad": {
+        "auroc": 74.05,
+        "ap": 84.72,
+        "eer": 31.0,
+        "tpr5": 21.24,
+        "tpr1": 6.72,
+        "F-F": 77.11,
+        "R-F": 73.77,
+        "F-R": 67.88
+      },
+      "crf23": {
+        "auroc": 71.0,
+        "ap": 87.57,
+        "eer": 34.55,
+        "tpr5": 21.56,
+        "tpr1": 6.75,
+        "F-F": 75.41,
+        "R-F": 68.51,
+        "F-R": 64.94
+      },
+      "homol_tv_vs_FR": 69.72,
+      "camera_pan": {
+        "clean": 78.34,
+        "pan2d": 54.84,
+        "dibr3d": 50.2
+      },
+      "fakeav_new960": {
+        "auroc": 78.33,
+        "ap": 91.63,
+        "eer": 29.58,
+        "tpr5": 39.72,
+        "tpr1": 19.86,
+        "F-F": 88.34,
+        "R-F": 86.41,
+        "F-R": 60.23
+      },
+      "mavos_dd_1000": {
+        "auroc": 61.63,
+        "per_generator": {
+          "MAVOS_echomimic": 63.88,
+          "MAVOS_freevc": 59.3,
+          "MAVOS_inswapper": 47.26,
+          "MAVOS_liveportrait": 57.14,
+          "MAVOS_memo": 80.57
+        }
+      },
+      "unseen2026_vs_ugc500": 87.38,
+      "unseen2026_vs_vgg400": 72.81,
+      "real_fpr_at_tau95": {
+        "mvad_ugc_500": 4.4,
+        "crf23_real_240": 4.58,
+        "talkvid_300": 2.0,
+        "humoset_200": 9.5,
+        "lavdf_test80": 16.25,
+        "fakeav_new240": 3.33,
+        "mavos_real300": 2.67,
+        "vggsound_400": 9.75,
+        "pan2d_real100": 3.0
+      }
+    },
+    "4_SP_CTF_Full_Primary": {
+      "mvad": {
+        "auroc": 73.87,
+        "ap": 84.79,
+        "eer": 31.24,
+        "tpr5": 21.59,
+        "tpr1": 6.9,
+        "F-F": 76.67,
+        "R-F": 73.66,
+        "F-R": 68.19
+      },
+      "crf23": {
+        "auroc": 71.11,
+        "ap": 87.87,
+        "eer": 35.43,
+        "tpr5": 23.68,
+        "tpr1": 6.88,
+        "F-F": 75.31,
+        "R-F": 68.76,
+        "F-R": 65.32
+      },
+      "homol_tv_vs_FR": 68.59,
+      "camera_pan": {
+        "clean": 79.03,
+        "pan2d": 52.89,
+        "dibr3d": 48.09
+      },
+      "fakeav_new960": {
+        "auroc": 76.82,
+        "ap": 90.21,
+        "eer": 29.58,
+        "tpr5": 36.39,
+        "tpr1": 0.0,
+        "F-F": 88.03,
+        "R-F": 81.82,
+        "F-R": 60.62
+      },
+      "mavos_dd_1000": {
+        "auroc": 70.02,
+        "per_generator": {
+          "MAVOS_echomimic": 93.15,
+          "MAVOS_freevc": 59.76,
+          "MAVOS_inswapper": 47.52,
+          "MAVOS_liveportrait": 58.24,
+          "MAVOS_memo": 91.43
+        }
+      },
+      "unseen2026_vs_ugc500": 87.37,
+      "unseen2026_vs_vgg400": 72.6,
+      "real_fpr_at_tau95": {
+        "mvad_ugc_500": 3.8,
+        "crf23_real_240": 3.33,
+        "talkvid_300": 2.67,
+        "humoset_200": 9.0,
+        "lavdf_test80": 10.0,
+        "fakeav_new240": 5.0,
+        "mavos_real300": 2.67,
+        "vggsound_400": 8.5,
+        "pan2d_real100": 4.0
+      }
+    }
+  }
+}

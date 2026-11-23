@@ -1,0 +1,1034 @@
+{
+  "mc3d_real_physics_law_r2": {
+    "log_flicker_r2": 0.7582,
+    "log_warp_r2": 0.7748,
+    "log_dgrid_vel_r2": 0.7561
+  },
+  "priority2_v5_mvad": {
+    "official_mvad": {
+      "ablations": {
+        "0. Causal AV-JEPA v3 (Dir-A Baseline)": {
+          "Overall": {
+            "auroc": 76.77,
+            "ci95": [
+              74.25,
+              79.39
+            ],
+            "ap": 86.91
+          },
+          "F-F (Joint)": {
+            "auroc": 77.47,
+            "ci95": [
+              74.49,
+              80.2
+            ],
+            "ap": 77.99
+          },
+          "R-F (V2A)": {
+            "auroc": 80.46,
+            "ci95": [
+              77.52,
+              83.38
+            ],
+            "ap": 72.36
+          },
+          "F-R (A2V)": {
+            "auroc": 69.73,
+            "ci95": [
+              65.66,
+              73.59
+            ],
+            "ap": 49.18
+          }
+        },
+        "1. Causal AV-JEPA v4 (Uncond. 3D + Single-Step 125ms)": {
+          "Overall": {
+            "auroc": 79.78,
+            "ci95": [
+              77.36,
+              82.01
+            ],
+            "ap": 87.86
+          },
+          "F-F (Joint)": {
+            "auroc": 80.16,
+            "ci95": [
+              77.36,
+              82.8
+            ],
+            "ap": 79.81
+          },
+          "R-F (V2A)": {
+            "auroc": 79.0,
+            "ci95": [
+              76.0,
+              82.02
+            ],
+            "ap": 68.84
+          },
+          "F-R (A2V)": {
+            "auroc": 80.12,
+            "ci95": [
+              76.88,
+              83.14
+            ],
+            "ap": 57.14
+          }
+        },
+        "2. MC-3D Probe B1+ Alone (Motion-Conditioned 3D Law)": {
+          "Overall": {
+            "auroc": 73.77,
+            "ci95": [
+              71.46,
+              76.35
+            ],
+            "ap": 85.2
+          },
+          "F-F (Joint)": {
+            "auroc": 82.37,
+            "ci95": [
+              79.8,
+              84.91
+            ],
+            "ap": 82.14
+          },
+          "R-F (V2A)": {
+            "auroc": 65.24,
+            "ci95": [
+              61.45,
+              69.09
+            ],
+            "ap": 54.08
+          },
+          "F-R (A2V)": {
+            "auroc": 68.08,
+            "ci95": [
+              64.02,
+              71.76
+            ],
+            "ap": 47.02
+          }
+        },
+        "3. Multi-Horizon Rollout Alone ({125,250,500}ms)": {
+          "Overall": {
+            "auroc": 63.35,
+            "ci95": [
+              60.46,
+              66.14
+            ],
+            "ap": 79.37
+          },
+          "F-F (Joint)": {
+            "auroc": 60.05,
+            "ci95": [
+              56.6,
+              63.5
+            ],
+            "ap": 61.94
+          },
+          "R-F (V2A)": {
+            "auroc": 56.94,
+            "ci95": [
+              53.14,
+              60.85
+            ],
+            "ap": 48.21
+          },
+          "F-R (A2V)": {
+            "auroc": 80.04,
+            "ci95": [
+              76.44,
+              83.24
+            ],
+            "ap": 65.08
+          }
+        },
+        "4. v4 + Motion-Conditioned 3D Parallax (MC-3D Only)": {
+          "Overall": {
+            "auroc": 80.16,
+            "ci95": [
+              77.72,
+              82.34
+            ],
+            "ap": 88.05
+          },
+          "F-F (Joint)": {
+            "auroc": 80.91,
+            "ci95": [
+              78.14,
+              83.47
+            ],
+            "ap": 80.27
+          },
+          "R-F (V2A)": {
+            "auroc": 78.97,
+            "ci95": [
+              75.93,
+              81.94
+            ],
+            "ap": 68.44
+          },
+          "F-R (A2V)": {
+            "auroc": 80.3,
+            "ci95": [
+              77.08,
+              83.27
+            ],
+            "ap": 58.44
+          }
+        },
+        "5. v4 + Multi-Horizon Rollout ({125,250,500}ms Only)": {
+          "Overall": {
+            "auroc": 79.78,
+            "ci95": [
+              77.29,
+              82.03
+            ],
+            "ap": 87.89
+          },
+          "F-F (Joint)": {
+            "auroc": 79.94,
+            "ci95": [
+              77.08,
+              82.55
+            ],
+            "ap": 79.71
+          },
+          "R-F (V2A)": {
+            "auroc": 78.77,
+            "ci95": [
+              75.73,
+              81.84
+            ],
+            "ap": 68.66
+          },
+          "F-R (A2V)": {
+            "auroc": 80.94,
+            "ci95": [
+              77.81,
+              83.98
+            ],
+            "ap": 58.16
+          }
+        },
+        "6. Full Causal AV-JEPA v5 (MC-3D + Multi-Horizon Rollout)": {
+          "Overall": {
+            "auroc": 80.14,
+            "ci95": [
+              77.71,
+              82.39
+            ],
+            "ap": 88.08
+          },
+          "F-F (Joint)": {
+            "auroc": 80.67,
+            "ci95": [
+              77.87,
+              83.28
+            ],
+            "ap": 80.16
+          },
+          "R-F (V2A)": {
+            "auroc": 78.78,
+            "ci95": [
+              75.72,
+              81.78
+            ],
+            "ap": 68.28
+          },
+          "F-R (A2V)": {
+            "auroc": 81.05,
+            "ci95": [
+              77.84,
+              84.0
+            ],
+            "ap": 59.39
+          }
+        }
+      },
+      "per_generator": {
+        "FoleyCrafter": {
+          "modality_type": "real_fake",
+          "n_fake": 120,
+          "v4_auroc": 80.9,
+          "v4_mc3d_auroc": 80.79,
+          "v4_mh_auroc": 80.75,
+          "v5_auroc": 80.63,
+          "ci95": [
+            76.6,
+            84.3
+          ],
+          "delta_vs_v4": -0.27
+        },
+        "HunyuanFoley": {
+          "modality_type": "real_fake",
+          "n_fake": 120,
+          "v4_auroc": 71.98,
+          "v4_mc3d_auroc": 72.31,
+          "v4_mh_auroc": 71.71,
+          "v5_auroc": 72.08,
+          "ci95": [
+            67.14,
+            76.96
+          ],
+          "delta_vs_v4": 0.11
+        },
+        "Kling3.0": {
+          "modality_type": "fake_fake",
+          "n_fake": 120,
+          "v4_auroc": 70.58,
+          "v4_mc3d_auroc": 71.51,
+          "v4_mh_auroc": 70.06,
+          "v5_auroc": 70.85,
+          "ci95": [
+            64.93,
+            76.31
+          ],
+          "delta_vs_v4": 0.27
+        },
+        "KlingAvatar": {
+          "modality_type": "fake_real",
+          "n_fake": 120,
+          "v4_auroc": 77.47,
+          "v4_mc3d_auroc": 78.27,
+          "v4_mh_auroc": 78.3,
+          "v5_auroc": 79.05,
+          "ci95": [
+            74.89,
+            82.91
+          ],
+          "delta_vs_v4": 1.57
+        },
+        "MMAudio": {
+          "modality_type": "real_fake",
+          "n_fake": 120,
+          "v4_auroc": 84.12,
+          "v4_mc3d_auroc": 83.82,
+          "v4_mh_auroc": 83.86,
+          "v5_auroc": 83.62,
+          "ci95": [
+            80.04,
+            86.88
+          ],
+          "delta_vs_v4": -0.51
+        },
+        "Seedance2.0": {
+          "modality_type": "fake_fake",
+          "n_fake": 118,
+          "v4_auroc": 91.47,
+          "v4_mc3d_auroc": 91.85,
+          "v4_mh_auroc": 91.34,
+          "v5_auroc": 91.67,
+          "ci95": [
+            89.1,
+            94.08
+          ],
+          "delta_vs_v4": 0.21
+        },
+        "Sora2": {
+          "modality_type": "fake_fake",
+          "n_fake": 119,
+          "v4_auroc": 63.81,
+          "v4_mc3d_auroc": 65.52,
+          "v4_mh_auroc": 63.73,
+          "v5_auroc": 65.48,
+          "ci95": [
+            60.26,
+            70.86
+          ],
+          "delta_vs_v4": 1.67
+        },
+        "Veo3": {
+          "modality_type": "fake_fake",
+          "n_fake": 39,
+          "v4_auroc": 83.79,
+          "v4_mc3d_auroc": 83.93,
+          "v4_mh_auroc": 83.56,
+          "v5_auroc": 83.66,
+          "ci95": [
+            77.51,
+            89.19
+          ],
+          "delta_vs_v4": -0.13
+        },
+        "Wan2.1_A2V": {
+          "modality_type": "fake_real",
+          "n_fake": 120,
+          "v4_auroc": 82.78,
+          "v4_mc3d_auroc": 82.33,
+          "v4_mh_auroc": 83.59,
+          "v5_auroc": 83.06,
+          "ci95": [
+            79.13,
+            86.48
+          ],
+          "delta_vs_v4": 0.28
+        },
+        "Wan2.6": {
+          "modality_type": "fake_fake",
+          "n_fake": 120,
+          "v4_auroc": 93.66,
+          "v4_mc3d_auroc": 93.85,
+          "v4_mh_auroc": 93.5,
+          "v5_auroc": 93.75,
+          "ci95": [
+            91.5,
+            95.55
+          ],
+          "delta_vs_v4": 0.1
+        }
+      }
+    },
+    "crf23_mvad": {
+      "ablations": {
+        "0. Causal AV-JEPA v3 (Dir-A Baseline)": {
+          "Overall": {
+            "auroc": 71.52,
+            "ci95": [
+              67.7,
+              75.23
+            ],
+            "ap": 87.45
+          },
+          "F-F (Joint)": {
+            "auroc": 73.99,
+            "ci95": [
+              69.63,
+              77.97
+            ],
+            "ap": 79.86
+          },
+          "R-F (V2A)": {
+            "auroc": 71.87,
+            "ci95": [
+              67.3,
+              75.84
+            ],
+            "ap": 69.11
+          },
+          "F-R (A2V)": {
+            "auroc": 65.5,
+            "ci95": [
+              60.34,
+              70.49
+            ],
+            "ap": 51.35
+          }
+        },
+        "1. Causal AV-JEPA v4 (Uncond. 3D + Single-Step 125ms)": {
+          "Overall": {
+            "auroc": 74.94,
+            "ci95": [
+              71.24,
+              78.72
+            ],
+            "ap": 88.86
+          },
+          "F-F (Joint)": {
+            "auroc": 77.26,
+            "ci95": [
+              73.57,
+              81.01
+            ],
+            "ap": 82.56
+          },
+          "R-F (V2A)": {
+            "auroc": 70.77,
+            "ci95": [
+              66.19,
+              75.0
+            ],
+            "ap": 67.67
+          },
+          "F-R (A2V)": {
+            "auroc": 76.05,
+            "ci95": [
+              71.57,
+              80.31
+            ],
+            "ap": 59.22
+          }
+        },
+        "2. MC-3D Probe B1+ Alone (Motion-Conditioned 3D Law)": {
+          "Overall": {
+            "auroc": 74.19,
+            "ci95": [
+              70.77,
+              77.86
+            ],
+            "ap": 88.85
+          },
+          "F-F (Joint)": {
+            "auroc": 82.54,
+            "ci95": [
+              79.18,
+              85.86
+            ],
+            "ap": 86.07
+          },
+          "R-F (V2A)": {
+            "auroc": 65.38,
+            "ci95": [
+              60.5,
+              70.18
+            ],
+            "ap": 62.05
+          },
+          "F-R (A2V)": {
+            "auroc": 68.82,
+            "ci95": [
+              63.9,
+              73.96
+            ],
+            "ap": 54.94
+          }
+        },
+        "3. Multi-Horizon Rollout Alone ({125,250,500}ms)": {
+          "Overall": {
+            "auroc": 61.08,
+            "ci95": [
+              56.61,
+              65.12
+            ],
+            "ap": 82.86
+          },
+          "F-F (Joint)": {
+            "auroc": 61.21,
+            "ci95": [
+              56.79,
+              65.62
+            ],
+            "ap": 70.77
+          },
+          "R-F (V2A)": {
+            "auroc": 52.06,
+            "ci95": [
+              46.54,
+              56.8
+            ],
+            "ap": 51.97
+          },
+          "F-R (A2V)": {
+            "auroc": 74.3,
+            "ci95": [
+              69.36,
+              78.78
+            ],
+            "ap": 62.58
+          }
+        },
+        "4. v4 + Motion-Conditioned 3D Parallax (MC-3D Only)": {
+          "Overall": {
+            "auroc": 75.43,
+            "ci95": [
+              71.75,
+              79.17
+            ],
+            "ap": 88.98
+          },
+          "F-F (Joint)": {
+            "auroc": 78.04,
+            "ci95": [
+              74.3,
+              81.88
+            ],
+            "ap": 82.82
+          },
+          "R-F (V2A)": {
+            "auroc": 71.06,
+            "ci95": [
+              66.44,
+              75.45
+            ],
+            "ap": 67.29
+          },
+          "F-R (A2V)": {
+            "auroc": 76.18,
+            "ci95": [
+              71.35,
+              80.34
+            ],
+            "ap": 60.42
+          }
+        },
+        "5. v4 + Multi-Horizon Rollout ({125,250,500}ms Only)": {
+          "Overall": {
+            "auroc": 74.87,
+            "ci95": [
+              71.24,
+              78.68
+            ],
+            "ap": 88.84
+          },
+          "F-F (Joint)": {
+            "auroc": 77.19,
+            "ci95": [
+              73.47,
+              81.0
+            ],
+            "ap": 82.47
+          },
+          "R-F (V2A)": {
+            "auroc": 70.41,
+            "ci95": [
+              65.84,
+              74.6
+            ],
+            "ap": 67.5
+          },
+          "F-R (A2V)": {
+            "auroc": 76.42,
+            "ci95": [
+              71.89,
+              80.56
+            ],
+            "ap": 59.81
+          }
+        },
+        "6. Full Causal AV-JEPA v5 (MC-3D + Multi-Horizon Rollout)": {
+          "Overall": {
+            "auroc": 75.3,
+            "ci95": [
+              71.6,
+              79.02
+            ],
+            "ap": 88.94
+          },
+          "F-F (Joint)": {
+            "auroc": 77.91,
+            "ci95": [
+              74.18,
+              81.74
+            ],
+            "ap": 82.74
+          },
+          "R-F (V2A)": {
+            "auroc": 70.66,
+            "ci95": [
+              65.97,
+              74.95
+            ],
+            "ap": 66.99
+          },
+          "F-R (A2V)": {
+            "auroc": 76.47,
+            "ci95": [
+              71.69,
+              80.6
+            ],
+            "ap": 60.85
+          }
+        }
+      },
+      "per_generator": {
+        "FoleyCrafter": {
+          "modality_type": "real_fake",
+          "n_fake": 80,
+          "v4_auroc": 73.5,
+          "v4_mc3d_auroc": 73.61,
+          "v4_mh_auroc": 73.27,
+          "v5_auroc": 73.21,
+          "ci95": [
+            66.67,
+            79.28
+          ],
+          "delta_vs_v4": -0.29
+        },
+        "HunyuanFoley": {
+          "modality_type": "real_fake",
+          "n_fake": 80,
+          "v4_auroc": 62.21,
+          "v4_mc3d_auroc": 62.7,
+          "v4_mh_auroc": 61.77,
+          "v5_auroc": 62.35,
+          "ci95": [
+            55.11,
+            69.24
+          ],
+          "delta_vs_v4": 0.14
+        },
+        "Kling3.0": {
+          "modality_type": "fake_fake",
+          "n_fake": 80,
+          "v4_auroc": 66.67,
+          "v4_mc3d_auroc": 68.05,
+          "v4_mh_auroc": 66.68,
+          "v5_auroc": 67.81,
+          "ci95": [
+            59.87,
+            74.9
+          ],
+          "delta_vs_v4": 1.14
+        },
+        "KlingAvatar": {
+          "modality_type": "fake_real",
+          "n_fake": 80,
+          "v4_auroc": 74.01,
+          "v4_mc3d_auroc": 74.24,
+          "v4_mh_auroc": 74.3,
+          "v5_auroc": 74.42,
+          "ci95": [
+            68.75,
+            79.87
+          ],
+          "delta_vs_v4": 0.42
+        },
+        "MMAudio": {
+          "modality_type": "real_fake",
+          "n_fake": 80,
+          "v4_auroc": 76.61,
+          "v4_mc3d_auroc": 76.88,
+          "v4_mh_auroc": 76.2,
+          "v5_auroc": 76.41,
+          "ci95": [
+            70.57,
+            82.38
+          ],
+          "delta_vs_v4": -0.2
+        },
+        "Seedance2.0": {
+          "modality_type": "fake_fake",
+          "n_fake": 78,
+          "v4_auroc": 89.94,
+          "v4_mc3d_auroc": 89.93,
+          "v4_mh_auroc": 89.73,
+          "v5_auroc": 89.74,
+          "ci95": [
+            86.03,
+            92.95
+          ],
+          "delta_vs_v4": -0.2
+        },
+        "Sora2": {
+          "modality_type": "fake_fake",
+          "n_fake": 79,
+          "v4_auroc": 59.44,
+          "v4_mc3d_auroc": 61.05,
+          "v4_mh_auroc": 59.82,
+          "v5_auroc": 61.31,
+          "ci95": [
+            54.55,
+            67.86
+          ],
+          "delta_vs_v4": 1.87
+        },
+        "Veo3": {
+          "modality_type": "fake_fake",
+          "n_fake": 39,
+          "v4_auroc": 81.89,
+          "v4_mc3d_auroc": 82.15,
+          "v4_mh_auroc": 81.53,
+          "v5_auroc": 81.76,
+          "ci95": [
+            75.62,
+            87.04
+          ],
+          "delta_vs_v4": -0.13
+        },
+        "Wan2.1_A2V": {
+          "modality_type": "fake_real",
+          "n_fake": 80,
+          "v4_auroc": 78.09,
+          "v4_mc3d_auroc": 78.11,
+          "v4_mh_auroc": 78.55,
+          "v5_auroc": 78.52,
+          "ci95": [
+            73.15,
+            83.64
+          ],
+          "delta_vs_v4": 0.43
+        },
+        "Wan2.6": {
+          "modality_type": "fake_fake",
+          "n_fake": 80,
+          "v4_auroc": 90.82,
+          "v4_mc3d_auroc": 91.2,
+          "v4_mh_auroc": 90.49,
+          "v5_auroc": 90.98,
+          "ci95": [
+            87.44,
+            94.11
+          ],
+          "delta_vs_v4": 0.17
+        }
+      }
+    }
+  },
+  "cross_benchmark_unseen2026": {
+    "humoset_tripod_parallax_z_v4": 1.796,
+    "humoset_tripod_parallax_z_v5": 0.406,
+    "humoset_tripod_fp15_v4": 70.0,
+    "humoset_tripod_fp15_v5": 9.5,
+    "v4_overall": 81.54,
+    "v4_mc3d_overall": 81.68,
+    "v4_mh_overall": 81.04,
+    "v5_overall": 81.24,
+    "v5_ci95": [
+      78.8,
+      83.79
+    ],
+    "per_generator": {
+      "HunyuanAvatar": {
+        "n_fake": 22,
+        "v4_auroc": 62.31,
+        "v4_mc3d_auroc": 62.19,
+        "v5_auroc": 62.64,
+        "ci95": [
+          52.56,
+          72.44
+        ],
+        "delta": 0.33
+      },
+      "Jimeng3.5Pro": {
+        "n_fake": 70,
+        "v4_auroc": 88.27,
+        "v4_mc3d_auroc": 88.95,
+        "v5_auroc": 88.5,
+        "ci95": [
+          85.53,
+          91.47
+        ],
+        "delta": 0.23
+      },
+      "Kling2.5Turbo": {
+        "n_fake": 110,
+        "v4_auroc": 83.33,
+        "v4_mc3d_auroc": 83.54,
+        "v5_auroc": 83.09,
+        "ci95": [
+          79.52,
+          86.38
+        ],
+        "delta": -0.24
+      },
+      "Seedance1.5": {
+        "n_fake": 110,
+        "v4_auroc": 85.45,
+        "v4_mc3d_auroc": 85.3,
+        "v5_auroc": 84.76,
+        "ci95": [
+          81.41,
+          87.86
+        ],
+        "delta": -0.69
+      },
+      "ViduQ2": {
+        "n_fake": 110,
+        "v4_auroc": 75.39,
+        "v4_mc3d_auroc": 75.47,
+        "v5_auroc": 74.95,
+        "ci95": [
+          69.46,
+          79.78
+        ],
+        "delta": -0.44
+      }
+    }
+  },
+  "cross_benchmark_lavdf": {
+    "video_level": {
+      "Overall": {
+        "auroc": 61.38,
+        "ci95": [
+          56.01,
+          66.49
+        ]
+      },
+      "F-F": {
+        "auroc": 62.36,
+        "ci95": [
+          56.19,
+          68.16
+        ]
+      },
+      "R-F": {
+        "auroc": 65.77,
+        "ci95": [
+          59.54,
+          71.63
+        ]
+      },
+      "F-R": {
+        "auroc": 56.0,
+        "ci95": [
+          49.53,
+          61.99
+        ]
+      }
+    },
+    "frame_localization_auroc": 78.69,
+    "frame_ci95": [
+      77.89,
+      79.44
+    ]
+  },
+  "zero_shot_modality_attribution": {
+    "visual_vs_audio_isolation_auroc": 87.44,
+    "ci95": [
+      84.37,
+      90.54
+    ],
+    "three_way_macro_recall": 55.67,
+    "confusion_matrix": {
+      "fake_real": {
+        "fake_real": {
+          "count": 186,
+          "pct": 77.5
+        },
+        "real_fake": {
+          "count": 23,
+          "pct": 9.58
+        },
+        "fake_fake": {
+          "count": 31,
+          "pct": 12.92
+        }
+      },
+      "real_fake": {
+        "fake_real": {
+          "count": 44,
+          "pct": 12.22
+        },
+        "real_fake": {
+          "count": 249,
+          "pct": 69.17
+        },
+        "fake_fake": {
+          "count": 67,
+          "pct": 18.61
+        }
+      },
+      "fake_fake": {
+        "fake_real": {
+          "count": 151,
+          "pct": 29.26
+        },
+        "real_fake": {
+          "count": 260,
+          "pct": 50.39
+        },
+        "fake_fake": {
+          "count": 105,
+          "pct": 20.35
+        }
+      }
+    }
+  },
+  "fewshot_dirC_v5": {
+    "K=0 (Zero-Fake)": {
+      "ours_v5_all": 80.14,
+      "ours_v5_unseen9": 80.08,
+      "ours_v5_crf23": 75.3
+    },
+    "K=6 (2/quad)": {
+      "static_probe_all": [
+        60.32,
+        4.21
+      ],
+      "scratch_dyn_all": [
+        61.62,
+        3.39
+      ],
+      "ours_v5_all": [
+        80.19,
+        0.72
+      ],
+      "ours_v5_unseen9": [
+        80.16,
+        0.78
+      ],
+      "ours_v5_crf23": [
+        76.28,
+        0.86
+      ]
+    },
+    "K=12 (4/quad)": {
+      "static_probe_all": [
+        64.12,
+        4.28
+      ],
+      "scratch_dyn_all": [
+        63.49,
+        3.21
+      ],
+      "ours_v5_all": [
+        80.22,
+        0.94
+      ],
+      "ours_v5_unseen9": [
+        80.2,
+        0.97
+      ],
+      "ours_v5_crf23": [
+        76.29,
+        1.09
+      ]
+    },
+    "K=24 (8/quad)": {
+      "static_probe_all": [
+        66.65,
+        2.95
+      ],
+      "scratch_dyn_all": [
+        66.23,
+        2.11
+      ],
+      "ours_v5_all": [
+        80.31,
+        0.78
+      ],
+      "ours_v5_unseen9": [
+        80.26,
+        0.86
+      ],
+      "ours_v5_crf23": [
+        76.81,
+        0.82
+      ]
+    },
+    "K=48 (16/quad)": {
+      "static_probe_all": [
+        67.74,
+        2.3
+      ],
+      "scratch_dyn_all": [
+        68.09,
+        1.91
+      ],
+      "ours_v5_all": [
+        79.77,
+        1.07
+      ],
+      "ours_v5_unseen9": [
+        79.68,
+        1.16
+      ],
+      "ours_v5_crf23": [
+        76.64,
+        1.1
+      ]
+    },
+    "K=96 (32/quad)": {
+      "static_probe_all": [
+        69.74,
+        1.96
+      ],
+      "scratch_dyn_all": [
+        71.02,
+        1.54
+      ],
+      "ours_v5_all": [
+        80.15,
+        0.75
+      ],
+      "ours_v5_unseen9": [
+        80.0,
+        0.73
+      ],
+      "ours_v5_crf23": [
+        77.34,
+        0.8
+      ]
+    }
+  }
+}

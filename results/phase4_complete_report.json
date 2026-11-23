@@ -1,0 +1,749 @@
+{
+  "literature_reference": {
+    "PE-AV Zero-Shot Cross-Modal Similarity (Reported in Hu et al., MVAD / Less-is-More 2026)": 40.28
+  },
+  "public_baselines_mvad": {
+    "official_mvad": {
+      "1. Classic AV-Onset Energy Sync (AVFF-Style Zero-Shot)": {
+        "Overall": {
+          "auroc": 50.1,
+          "ci95": [
+            47.06,
+            53.11
+          ],
+          "ap": 70.0
+        },
+        "F-F (Joint)": {
+          "auroc": 49.43,
+          "ci95": [
+            45.5,
+            52.86
+          ],
+          "ap": 52.3
+        },
+        "R-F (V2A)": {
+          "auroc": 51.57,
+          "ci95": [
+            47.43,
+            55.78
+          ],
+          "ap": 44.26
+        },
+        "F-R (A2V)": {
+          "auroc": 49.32,
+          "ci95": [
+            44.91,
+            54.05
+          ],
+          "ap": 31.95
+        }
+      },
+      "2. CLIP + CLAP Cross-Modal Desync (PE-AV/ImageBind Paradigm)": {
+        "Overall": {
+          "auroc": 76.05,
+          "ci95": [
+            73.61,
+            78.65
+          ],
+          "ap": 87.05
+        },
+        "F-F (Joint)": {
+          "auroc": 80.27,
+          "ci95": [
+            77.44,
+            82.95
+          ],
+          "ap": 80.56
+        },
+        "R-F (V2A)": {
+          "auroc": 83.74,
+          "ci95": [
+            81.39,
+            86.41
+          ],
+          "ap": 75.82
+        },
+        "F-R (A2V)": {
+          "auroc": 55.43,
+          "ci95": [
+            51.45,
+            59.57
+          ],
+          "ap": 39.08
+        }
+      },
+      "3. CLIP-ViT D3 / RIGID Zero-Shot Temporal Curvature Drift": {
+        "Overall": {
+          "auroc": 57.91,
+          "ci95": [
+            54.66,
+            60.91
+          ],
+          "ap": 73.68
+        },
+        "F-F (Joint)": {
+          "auroc": 59.86,
+          "ci95": [
+            55.94,
+            63.48
+          ],
+          "ap": 59.79
+        },
+        "R-F (V2A)": {
+          "auroc": 52.8,
+          "ci95": [
+            48.89,
+            56.18
+          ],
+          "ap": 42.81
+        },
+        "F-R (A2V)": {
+          "auroc": 61.39,
+          "ci95": [
+            57.92,
+            65.15
+          ],
+          "ap": 38.17
+        }
+      },
+      "4. DINOv2 Self-Supervised Spatiotemporal Drift + k-NN": {
+        "Overall": {
+          "auroc": 65.62,
+          "ci95": [
+            62.54,
+            68.32
+          ],
+          "ap": 79.73
+        },
+        "F-F (Joint)": {
+          "auroc": 68.77,
+          "ci95": [
+            65.51,
+            72.24
+          ],
+          "ap": 68.93
+        },
+        "R-F (V2A)": {
+          "auroc": 62.84,
+          "ci95": [
+            59.33,
+            66.68
+          ],
+          "ap": 53.06
+        },
+        "F-R (A2V)": {
+          "auroc": 63.01,
+          "ci95": [
+            58.43,
+            67.31
+          ],
+          "ap": 42.44
+        }
+      },
+      "5. Static V-JEPA 2 + AST DeepSVDD Hypersphere (No Dynamics)": {
+        "Overall": {
+          "auroc": 71.31,
+          "ci95": [
+            68.34,
+            73.79
+          ],
+          "ap": 84.07
+        },
+        "F-F (Joint)": {
+          "auroc": 69.43,
+          "ci95": [
+            66.02,
+            72.67
+          ],
+          "ap": 72.22
+        },
+        "R-F (V2A)": {
+          "auroc": 76.15,
+          "ci95": [
+            72.45,
+            79.14
+          ],
+          "ap": 68.36
+        },
+        "F-R (A2V)": {
+          "auroc": 68.08,
+          "ci95": [
+            64.18,
+            71.66
+          ],
+          "ap": 46.15
+        }
+      },
+      "6. Static V-JEPA 2 + AST One-Class k-NN (k=15, No Dynamics)": {
+        "Overall": {
+          "auroc": 68.96,
+          "ci95": [
+            66.23,
+            71.45
+          ],
+          "ap": 84.98
+        },
+        "F-F (Joint)": {
+          "auroc": 76.18,
+          "ci95": [
+            72.87,
+            79.17
+          ],
+          "ap": 79.27
+        },
+        "R-F (V2A)": {
+          "auroc": 83.05,
+          "ci95": [
+            80.13,
+            85.53
+          ],
+          "ap": 75.89
+        },
+        "F-R (A2V)": {
+          "auroc": 32.31,
+          "ci95": [
+            28.35,
+            37.34
+          ],
+          "ap": 31.44
+        }
+      },
+      "7. Ours: Causal AV-JEPA v4 (Zero-Fake Physical World Model)": {
+        "Overall": {
+          "auroc": 79.8,
+          "ci95": [
+            77.27,
+            82.23
+          ],
+          "ap": 87.87
+        },
+        "F-F (Joint)": {
+          "auroc": 80.18,
+          "ci95": [
+            77.3,
+            83.18
+          ],
+          "ap": 79.82
+        },
+        "R-F (V2A)": {
+          "auroc": 79.0,
+          "ci95": [
+            76.0,
+            81.96
+          ],
+          "ap": 68.85
+        },
+        "F-R (A2V)": {
+          "auroc": 80.2,
+          "ci95": [
+            77.31,
+            83.21
+          ],
+          "ap": 57.27
+        }
+      }
+    },
+    "crf23_mvad": {
+      "1. Classic AV-Onset Energy Sync (AVFF-Style Zero-Shot)": {
+        "Overall": {
+          "auroc": 51.56,
+          "ci95": [
+            47.58,
+            55.39
+          ],
+          "ap": 76.84
+        },
+        "F-F (Joint)": {
+          "auroc": 50.29,
+          "ci95": [
+            46.04,
+            54.78
+          ],
+          "ap": 60.34
+        },
+        "R-F (V2A)": {
+          "auroc": 52.6,
+          "ci95": [
+            47.79,
+            57.72
+          ],
+          "ap": 53.14
+        },
+        "F-R (A2V)": {
+          "auroc": 52.81,
+          "ci95": [
+            47.83,
+            58.83
+          ],
+          "ap": 41.55
+        }
+      },
+      "2. CLIP + CLAP Cross-Modal Desync (PE-AV/ImageBind Paradigm)": {
+        "Overall": {
+          "auroc": 74.04,
+          "ci95": [
+            70.73,
+            77.26
+          ],
+          "ap": 89.18
+        },
+        "F-F (Joint)": {
+          "auroc": 78.33,
+          "ci95": [
+            74.96,
+            81.74
+          ],
+          "ap": 83.65
+        },
+        "R-F (V2A)": {
+          "auroc": 81.47,
+          "ci95": [
+            77.61,
+            84.75
+          ],
+          "ap": 78.0
+        },
+        "F-R (A2V)": {
+          "auroc": 53.36,
+          "ci95": [
+            47.26,
+            58.46
+          ],
+          "ap": 43.08
+        }
+      },
+      "3. CLIP-ViT D3 / RIGID Zero-Shot Temporal Curvature Drift": {
+        "Overall": {
+          "auroc": 61.04,
+          "ci95": [
+            56.95,
+            65.05
+          ],
+          "ap": 81.69
+        },
+        "F-F (Joint)": {
+          "auroc": 61.21,
+          "ci95": [
+            56.86,
+            65.24
+          ],
+          "ap": 70.08
+        },
+        "R-F (V2A)": {
+          "auroc": 55.24,
+          "ci95": [
+            49.76,
+            60.46
+          ],
+          "ap": 52.12
+        },
+        "F-R (A2V)": {
+          "auroc": 69.37,
+          "ci95": [
+            63.99,
+            74.3
+          ],
+          "ap": 53.9
+        }
+      },
+      "4. DINOv2 Self-Supervised Spatiotemporal Drift + k-NN": {
+        "Overall": {
+          "auroc": 64.17,
+          "ci95": [
+            60.0,
+            67.81
+          ],
+          "ap": 84.77
+        },
+        "F-F (Joint)": {
+          "auroc": 68.24,
+          "ci95": [
+            64.1,
+            72.58
+          ],
+          "ap": 77.24
+        },
+        "R-F (V2A)": {
+          "auroc": 61.64,
+          "ci95": [
+            56.76,
+            65.71
+          ],
+          "ap": 60.25
+        },
+        "F-R (A2V)": {
+          "auroc": 58.89,
+          "ci95": [
+            52.84,
+            64.28
+          ],
+          "ap": 48.77
+        }
+      },
+      "5. Static V-JEPA 2 + AST DeepSVDD Hypersphere (No Dynamics)": {
+        "Overall": {
+          "auroc": 69.68,
+          "ci95": [
+            66.3,
+            73.43
+          ],
+          "ap": 87.29
+        },
+        "F-F (Joint)": {
+          "auroc": 69.37,
+          "ci95": [
+            65.94,
+            73.44
+          ],
+          "ap": 78.57
+        },
+        "R-F (V2A)": {
+          "auroc": 69.62,
+          "ci95": [
+            64.98,
+            74.01
+          ],
+          "ap": 68.43
+        },
+        "F-R (A2V)": {
+          "auroc": 70.48,
+          "ci95": [
+            65.39,
+            75.51
+          ],
+          "ap": 56.47
+        }
+      },
+      "6. Static V-JEPA 2 + AST One-Class k-NN (k=15, No Dynamics)": {
+        "Overall": {
+          "auroc": 65.91,
+          "ci95": [
+            62.6,
+            69.48
+          ],
+          "ap": 86.97
+        },
+        "F-F (Joint)": {
+          "auroc": 74.84,
+          "ci95": [
+            71.31,
+            78.7
+          ],
+          "ap": 82.63
+        },
+        "R-F (V2A)": {
+          "auroc": 76.59,
+          "ci95": [
+            72.41,
+            80.22
+          ],
+          "ap": 74.14
+        },
+        "F-R (A2V)": {
+          "auroc": 30.01,
+          "ci95": [
+            24.2,
+            35.87
+          ],
+          "ap": 35.48
+        }
+      },
+      "7. Ours: Causal AV-JEPA v4 (Zero-Fake Physical World Model)": {
+        "Overall": {
+          "auroc": 75.0,
+          "ci95": [
+            71.29,
+            78.61
+          ],
+          "ap": 88.88
+        },
+        "F-F (Joint)": {
+          "auroc": 77.33,
+          "ci95": [
+            73.72,
+            81.03
+          ],
+          "ap": 82.59
+        },
+        "R-F (V2A)": {
+          "auroc": 70.87,
+          "ci95": [
+            66.42,
+            75.42
+          ],
+          "ap": 67.72
+        },
+        "F-R (A2V)": {
+          "auroc": 76.04,
+          "ci95": [
+            71.79,
+            80.33
+          ],
+          "ap": 59.24
+        }
+      }
+    }
+  },
+  "cross_benchmark_unseen2026": {
+    "n_real": 700,
+    "n_fake": 422,
+    "methods": {
+      "CLIP-ViT D3 Drift": {
+        "auroc": 60.83,
+        "ci95": [
+          57.12,
+          63.89
+        ]
+      },
+      "DINOv2 Drift + k-NN": {
+        "auroc": 72.19,
+        "ci95": [
+          68.71,
+          74.93
+        ]
+      },
+      "Static V-JEPA2+AST k-NN": {
+        "auroc": 83.56,
+        "ci95": [
+          80.58,
+          86.26
+        ]
+      },
+      "Ours: Frozen Causal AV-JEPA v4": {
+        "auroc": 81.5,
+        "ci95": [
+          78.98,
+          83.84
+        ]
+      }
+    },
+    "per_generator": {
+      "HunyuanAvatar": {
+        "n_fake": 22,
+        "auroc": 62.31,
+        "ci95": [
+          52.8,
+          70.48
+        ]
+      },
+      "Jimeng3.5Pro": {
+        "n_fake": 70,
+        "auroc": 88.13,
+        "ci95": [
+          84.83,
+          90.94
+        ]
+      },
+      "Kling2.5Turbo": {
+        "n_fake": 110,
+        "auroc": 83.26,
+        "ci95": [
+          80.04,
+          86.7
+        ]
+      },
+      "Seedance1.5": {
+        "n_fake": 110,
+        "auroc": 85.4,
+        "ci95": [
+          82.24,
+          88.5
+        ]
+      },
+      "ViduQ2": {
+        "n_fake": 110,
+        "auroc": 75.46,
+        "ci95": [
+          69.98,
+          80.53
+        ]
+      }
+    }
+  },
+  "cross_benchmark_lavdf": {
+    "n_clips": 640,
+    "video_level": {
+      "Classic AV-Onset Energy Sync": {
+        "Overall": {
+          "auroc": 58.22,
+          "ci95": [
+            53.03,
+            63.43
+          ]
+        },
+        "F-F": {
+          "auroc": 62.09,
+          "ci95": [
+            55.87,
+            68.26
+          ]
+        },
+        "R-F": {
+          "auroc": 57.77,
+          "ci95": [
+            51.44,
+            63.74
+          ]
+        },
+        "F-R": {
+          "auroc": 54.8,
+          "ci95": [
+            48.87,
+            60.97
+          ]
+        }
+      },
+      "CLIP-ViT D3 Drift": {
+        "Overall": {
+          "auroc": 44.82,
+          "ci95": [
+            39.56,
+            49.75
+          ]
+        },
+        "F-F": {
+          "auroc": 43.48,
+          "ci95": [
+            37.55,
+            50.14
+          ]
+        },
+        "R-F": {
+          "auroc": 45.82,
+          "ci95": [
+            39.9,
+            52.24
+          ]
+        },
+        "F-R": {
+          "auroc": 45.17,
+          "ci95": [
+            39.47,
+            51.46
+          ]
+        }
+      },
+      "Static V-JEPA2+AST k-NN": {
+        "Overall": {
+          "auroc": 62.4,
+          "ci95": [
+            57.05,
+            67.59
+          ]
+        },
+        "F-F": {
+          "auroc": 63.74,
+          "ci95": [
+            57.8,
+            69.69
+          ]
+        },
+        "R-F": {
+          "auroc": 64.16,
+          "ci95": [
+            57.56,
+            71.15
+          ]
+        },
+        "F-R": {
+          "auroc": 59.3,
+          "ci95": [
+            52.63,
+            65.31
+          ]
+        }
+      },
+      "Ours: Frozen Causal AV-JEPA v4": {
+        "Overall": {
+          "auroc": 63.43,
+          "ci95": [
+            58.88,
+            68.89
+          ]
+        },
+        "F-F": {
+          "auroc": 64.84,
+          "ci95": [
+            58.82,
+            70.89
+          ]
+        },
+        "R-F": {
+          "auroc": 67.87,
+          "ci95": [
+            61.77,
+            73.52
+          ]
+        },
+        "F-R": {
+          "auroc": 57.58,
+          "ci95": [
+            50.42,
+            64.66
+          ]
+        }
+      }
+    },
+    "frame_level_localization": {
+      "n_partial_windows_evaluated": 763,
+      "lavdf_visual_only_frame_auroc": 64.13,
+      "lavdf_v4_multimodal_frame_auroc": 77.88,
+      "lavdf_ci95": [
+        77.09,
+        78.67
+      ],
+      "mvad_partial_splice_frame_auroc": 55.97,
+      "mvad_partial_splice_ci95": [
+        54.31,
+        57.81
+      ]
+    }
+  },
+  "zero_shot_modality_attribution": {
+    "visual_vs_audio_isolation_auroc": 86.74,
+    "ci95": [
+      83.63,
+      89.57
+    ],
+    "three_way_macro_recall_pct": 58.07,
+    "confusion_matrix_counts": [
+      [
+        189,
+        11,
+        40
+      ],
+      [
+        50,
+        223,
+        87
+      ],
+      [
+        139,
+        204,
+        173
+      ]
+    ],
+    "confusion_matrix_row_pct": [
+      [
+        78.75,
+        4.58,
+        16.67
+      ],
+      [
+        13.89,
+        61.94,
+        24.17
+      ],
+      [
+        26.94,
+        39.53,
+        33.53
+      ]
+    ],
+    "quadrant_order": [
+      "F-R (Visual Forged)",
+      "R-F (Audio Forged)",
+      "F-F (Both Forged)"
+    ]
+  }
+}

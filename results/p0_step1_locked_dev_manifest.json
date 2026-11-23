@@ -1,0 +1,74 @@
+{
+  "locked_bundle_path": "/root/autodl-tmp/causal_av_jepa/checkpoints/v6_p0_regime_cond/locked_v6_dev_bundle.pt",
+  "locked_bundle_sha256": "cf923c4d7b7e2bbd5eaee65d1ca11d5e417391ce542c0872fa3072871f1c0ee8",
+  "locked_timestamp_utc": "2026-11-19T10:48:24Z",
+  "test_files_touched_during_dev": 0,
+  "dev_summary": {
+    "1. Old v5 (Open-Cal Only, No TalkVid)": {
+      "tau95": 3.8391,
+      "ugc_fpr_at_5pct": 6.0,
+      "talkvid_fpr_at_5pct": 4.67,
+      "dev_ugc_all_auroc": 79.95,
+      "dev_mix_all_auroc": 74.34,
+      "dev_ff_auroc": 85.31,
+      "dev_rf_auroc": 81.79,
+      "dev_ugc_vs_fr_auroc": 67.43,
+      "dev_talkvid_vs_fr_auroc": 48.14
+    },
+    "2. Reviewer Q3 (TalkVid in Uncond. Calib-Only)": {
+      "tau95": 3.3154,
+      "ugc_fpr_at_5pct": 8.67,
+      "talkvid_fpr_at_5pct": 4.0,
+      "dev_ugc_all_auroc": 75.63,
+      "dev_mix_all_auroc": 76.94,
+      "dev_ff_auroc": 85.82,
+      "dev_rf_auroc": 82.46,
+      "dev_ugc_vs_fr_auroc": 46.9,
+      "dev_talkvid_vs_fr_auroc": 47.8
+    },
+    "3. Naive Global Pool (+TalkVid Uncond. Fit+Cal)": {
+      "tau95": 4.1168,
+      "ugc_fpr_at_5pct": 9.33,
+      "talkvid_fpr_at_5pct": 0.67,
+      "dev_ugc_all_auroc": 53.41,
+      "dev_mix_all_auroc": 70.84,
+      "dev_ff_auroc": 62.74,
+      "dev_rf_auroc": 68.81,
+      "dev_ugc_vs_fr_auroc": 13.65,
+      "dev_talkvid_vs_fr_auroc": 68.88
+    },
+    "4. Ours v6-Mode A1 (PIT Dual-Regime World+Probes, w=1, NO kNN, 0-Fake!)": {
+      "tau95": 2.1191,
+      "ugc_fpr_at_5pct": 9.33,
+      "talkvid_fpr_at_5pct": 1.33,
+      "dev_ugc_all_auroc": 78.2,
+      "dev_mix_all_auroc": 81.8,
+      "dev_ff_auroc": 84.85,
+      "dev_rf_auroc": 77.97,
+      "dev_ugc_vs_fr_auroc": 66.35,
+      "dev_talkvid_vs_fr_auroc": 76.15
+    },
+    "5. Ours v6-Mode A2 (PIT Dual-Regime Full +MixedBank kNN, w=1, 0-Fake!)": {
+      "tau95": 2.6216,
+      "ugc_fpr_at_5pct": 11.33,
+      "talkvid_fpr_at_5pct": 1.33,
+      "dev_ugc_all_auroc": 79.56,
+      "dev_mix_all_auroc": 83.61,
+      "dev_ff_auroc": 85.23,
+      "dev_rf_auroc": 77.43,
+      "dev_ugc_vs_fr_auroc": 72.29,
+      "dev_talkvid_vs_fr_auroc": 82.8
+    },
+    "6. Ours v6-Mode B  (PIT Dual-Regime MVAD-Dev Locked Weights)": {
+      "tau95": 2.6706,
+      "ugc_fpr_at_5pct": 9.33,
+      "talkvid_fpr_at_5pct": 1.33,
+      "dev_ugc_all_auroc": 81.49,
+      "dev_mix_all_auroc": 85.43,
+      "dev_ff_auroc": 86.73,
+      "dev_rf_auroc": 79.66,
+      "dev_ugc_vs_fr_auroc": 74.59,
+      "dev_talkvid_vs_fr_auroc": 84.79
+    }
+  }
+}

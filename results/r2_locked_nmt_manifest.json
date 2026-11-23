@@ -1,0 +1,48 @@
+{
+  "architecture": "NMT-Deconf (Closed-Form Non-Markovian Trajectory Typicality & Regime Deconfounding)",
+  "trainable_neural_parameters": 0,
+  "num_branches_K": 8,
+  "branch_names": [
+    "B_vis",
+    "B_aud",
+    "B_crs",
+    "B_3d_mc",
+    "B_mh",
+    "B_knn",
+    "B_phon50",
+    "B_art25"
+  ],
+  "removed_portrait_shortcuts": [
+    "act_dov (shallow DoF deficit)",
+    "periph_v (static peripheral motion)"
+  ],
+  "calibration_split": "Mix-Cal (500 real clips: 250 HarmonySet_cal + 250 TalkVid_cal)",
+  "marginal_transform": "Rank-Gauss Empirical CDF Normal-Scores (beta=1.5 Softplus Euclidean Disjunction)",
+  "weights_primary_dev": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.6,
+    0.8
+  ],
+  "weights_ablation_unit": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "locked_tau95_primary": 3.257564,
+  "locked_tau95_unit": 3.378226,
+  "mvad_dev_auroc_wdev": 78.9,
+  "mvad_dev_auroc_w1": 78.51,
+  "locked_utc_timestamp": "2026-11-19T18:20:39Z",
+  "prior_touch_on_fakeavceleb": false,
+  "sha256_digest": "51702cfcb38563832b862c8736b998235695f25e912409c52c4f4695a2dcf663"
+}

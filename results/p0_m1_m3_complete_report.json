@@ -1,0 +1,2030 @@
+{
+  "anti_leakage_manifest": {
+    "locked_bundle_sha256": "cf923c4d7b7e2bbd5eaee65d1ca11d5e417391ce542c0872fa3072871f1c0ee8",
+    "locked_timestamp_utc": "2026-11-19T10:48:24Z",
+    "dev_summary": {
+      "1. Old v5 (Open-Cal Only, No TalkVid)": {
+        "tau95": 3.8391,
+        "ugc_fpr_at_5pct": 6.0,
+        "talkvid_fpr_at_5pct": 4.67,
+        "dev_ugc_all_auroc": 79.95,
+        "dev_mix_all_auroc": 74.34,
+        "dev_ff_auroc": 85.31,
+        "dev_rf_auroc": 81.79,
+        "dev_ugc_vs_fr_auroc": 67.43,
+        "dev_talkvid_vs_fr_auroc": 48.14
+      },
+      "2. Reviewer Q3 (TalkVid in Uncond. Calib-Only)": {
+        "tau95": 3.3154,
+        "ugc_fpr_at_5pct": 8.67,
+        "talkvid_fpr_at_5pct": 4.0,
+        "dev_ugc_all_auroc": 75.63,
+        "dev_mix_all_auroc": 76.94,
+        "dev_ff_auroc": 85.82,
+        "dev_rf_auroc": 82.46,
+        "dev_ugc_vs_fr_auroc": 46.9,
+        "dev_talkvid_vs_fr_auroc": 47.8
+      },
+      "3. Naive Global Pool (+TalkVid Uncond. Fit+Cal)": {
+        "tau95": 4.1168,
+        "ugc_fpr_at_5pct": 9.33,
+        "talkvid_fpr_at_5pct": 0.67,
+        "dev_ugc_all_auroc": 53.41,
+        "dev_mix_all_auroc": 70.84,
+        "dev_ff_auroc": 62.74,
+        "dev_rf_auroc": 68.81,
+        "dev_ugc_vs_fr_auroc": 13.65,
+        "dev_talkvid_vs_fr_auroc": 68.88
+      },
+      "4. Ours v6-Mode A1 (PIT Dual-Regime World+Probes, w=1, NO kNN, 0-Fake!)": {
+        "tau95": 2.1191,
+        "ugc_fpr_at_5pct": 9.33,
+        "talkvid_fpr_at_5pct": 1.33,
+        "dev_ugc_all_auroc": 78.2,
+        "dev_mix_all_auroc": 81.8,
+        "dev_ff_auroc": 84.85,
+        "dev_rf_auroc": 77.97,
+        "dev_ugc_vs_fr_auroc": 66.35,
+        "dev_talkvid_vs_fr_auroc": 76.15
+      },
+      "5. Ours v6-Mode A2 (PIT Dual-Regime Full +MixedBank kNN, w=1, 0-Fake!)": {
+        "tau95": 2.6216,
+        "ugc_fpr_at_5pct": 11.33,
+        "talkvid_fpr_at_5pct": 1.33,
+        "dev_ugc_all_auroc": 79.56,
+        "dev_mix_all_auroc": 83.61,
+        "dev_ff_auroc": 85.23,
+        "dev_rf_auroc": 77.43,
+        "dev_ugc_vs_fr_auroc": 72.29,
+        "dev_talkvid_vs_fr_auroc": 82.8
+      },
+      "6. Ours v6-Mode B  (PIT Dual-Regime MVAD-Dev Locked Weights)": {
+        "tau95": 2.6706,
+        "ugc_fpr_at_5pct": 9.33,
+        "talkvid_fpr_at_5pct": 1.33,
+        "dev_ugc_all_auroc": 81.49,
+        "dev_mix_all_auroc": 85.43,
+        "dev_ff_auroc": 86.73,
+        "dev_rf_auroc": 79.66,
+        "dev_ugc_vs_fr_auroc": 74.59,
+        "dev_talkvid_vs_fr_auroc": 84.79
+      }
+    }
+  },
+  "table_p0_1_pure_real_portrait_fpr": {
+    "1. Old v5 (Open-Cal Only, No TalkVid)": {
+      "tau95": 3.8391,
+      "mvad_ugc_real_500_fpr": 4.2,
+      "talkvid_test_300_fpr": 8.67,
+      "humoset_real_200_fpr": 13.0,
+      "lavdf_real_160_fpr": 58.13,
+      "pooled_660_real_portraits_fpr": 21.97,
+      "at_theoretical_1645": null,
+      "portrait_mean_std": [
+        2.91,
+        1.346
+      ],
+      "ugc_mean_std": [
+        1.779,
+        1.046
+      ]
+    },
+    "2. Reviewer Q3 (TalkVid in Uncond. Calib-Only)": {
+      "tau95": 3.3154,
+      "mvad_ugc_real_500_fpr": 4.8,
+      "talkvid_test_300_fpr": 6.0,
+      "humoset_real_200_fpr": 17.5,
+      "lavdf_real_160_fpr": 62.5,
+      "pooled_660_real_portraits_fpr": 23.18,
+      "at_theoretical_1645": null,
+      "portrait_mean_std": [
+        2.455,
+        1.288
+      ],
+      "ugc_mean_std": [
+        1.706,
+        0.94
+      ]
+    },
+    "3. Naive Global Pool (+TalkVid Uncond. Fit+Cal)": {
+      "tau95": 4.1168,
+      "mvad_ugc_real_500_fpr": 4.2,
+      "talkvid_test_300_fpr": 0.67,
+      "humoset_real_200_fpr": 7.0,
+      "lavdf_real_160_fpr": 47.5,
+      "pooled_660_real_portraits_fpr": 13.94,
+      "at_theoretical_1645": null,
+      "portrait_mean_std": [
+        2.092,
+        1.582
+      ],
+      "ugc_mean_std": [
+        1.905,
+        0.996
+      ]
+    },
+    "4. Ours v6-Mode A1 (PIT Dual-Regime World+Probes, w=1, NO kNN, 0-Fake!)": {
+      "tau95": 2.1191,
+      "mvad_ugc_real_500_fpr": 18.6,
+      "talkvid_test_300_fpr": 3.67,
+      "humoset_real_200_fpr": 31.5,
+      "lavdf_real_160_fpr": 46.25,
+      "pooled_660_real_portraits_fpr": 22.42,
+      "at_theoretical_1645": {
+        "mvad_ugc_500_fpr": 23.2,
+        "talkvid_300_fpr": 8.0,
+        "humoset_200_fpr": 40.5,
+        "lavdf_160_fpr": 63.75,
+        "pooled_660_fpr": 31.36
+      },
+      "portrait_mean_std": [
+        1.09,
+        1.244
+      ],
+      "ugc_mean_std": [
+        0.632,
+        1.585
+      ]
+    },
+    "5. Ours v6-Mode A2 (PIT Dual-Regime Full +MixedBank kNN, w=1, 0-Fake!)": {
+      "tau95": 2.6216,
+      "mvad_ugc_real_500_fpr": 21.4,
+      "talkvid_test_300_fpr": 2.0,
+      "humoset_real_200_fpr": 25.0,
+      "lavdf_real_160_fpr": 86.88,
+      "pooled_660_real_portraits_fpr": 29.55,
+      "at_theoretical_1645": {
+        "mvad_ugc_500_fpr": 26.4,
+        "talkvid_300_fpr": 10.0,
+        "humoset_200_fpr": 51.5,
+        "lavdf_160_fpr": 94.38,
+        "pooled_660_fpr": 43.03
+      },
+      "portrait_mean_std": [
+        1.393,
+        1.524
+      ],
+      "ugc_mean_std": [
+        0.789,
+        1.728
+      ]
+    },
+    "6. Ours v6-Mode B  (PIT Dual-Regime MVAD-Dev Locked Weights)": {
+      "tau95": 2.6706,
+      "mvad_ugc_real_500_fpr": 19.8,
+      "talkvid_test_300_fpr": 1.33,
+      "humoset_real_200_fpr": 17.5,
+      "lavdf_real_160_fpr": 85.62,
+      "pooled_660_real_portraits_fpr": 26.67,
+      "at_theoretical_1645": {
+        "mvad_ugc_500_fpr": 26.6,
+        "talkvid_300_fpr": 8.33,
+        "humoset_200_fpr": 49.0,
+        "lavdf_160_fpr": 93.75,
+        "pooled_660_fpr": 41.36
+      },
+      "portrait_mean_std": [
+        1.332,
+        1.489
+      ],
+      "ugc_mean_std": [
+        0.811,
+        1.665
+      ]
+    }
+  },
+  "table_p0_2_homologous_portrait_vs_fr_avatars": {
+    "1. Old v5 (Open-Cal Only, No TalkVid)": {
+      "talkvid300_vs_mvad_fr240": {
+        "auroc": 53.95,
+        "ci95": [
+          48.98,
+          58.5
+        ],
+        "ap": 48.66,
+        "fpr95": 94.0,
+        "eer": 47.04,
+        "tpr_at_5fpr": 6.67
+      },
+      "talkvid300_vs_klingavatar": {
+        "auroc": 48.21,
+        "ci95": [
+          42.24,
+          54.2
+        ],
+        "ap": 27.92,
+        "fpr95": 94.67,
+        "eer": 51.67,
+        "tpr_at_5fpr": 2.5
+      },
+      "talkvid300_vs_wan21": {
+        "auroc": 50.0,
+        "ci95": [
+          50.0,
+          50.0
+        ],
+        "ap": NaN,
+        "fpr95": NaN,
+        "eer": 100.0,
+        "tpr_at_5fpr": 0.0
+      },
+      "humoset200_vs_mvad_fr240": {
+        "auroc": 41.57,
+        "ci95": [
+          36.03,
+          47.01
+        ],
+        "ap": 51.38,
+        "fpr95": 97.5,
+        "eer": 57.96,
+        "tpr_at_5fpr": 6.67
+      },
+      "humoset200_vs_hunyuan22": {
+        "auroc": 43.0,
+        "ci95": [
+          29.86,
+          56.07
+        ],
+        "ap": 9.23,
+        "fpr95": 96.0,
+        "eer": 54.52,
+        "tpr_at_5fpr": 4.55
+      },
+      "lavdf160_vs_mvad_fr240": {
+        "auroc": 14.01,
+        "ci95": [
+          10.54,
+          17.64
+        ],
+        "ap": 44.1,
+        "fpr95": 100.0,
+        "eer": 79.48,
+        "tpr_at_5fpr": 2.92
+      },
+      "pooled_660_portraits_vs_262_avatars": {
+        "auroc": 40.59,
+        "ci95": [
+          36.99,
+          44.43
+        ],
+        "ap": 24.45,
+        "fpr95": 96.52,
+        "eer": 57.68,
+        "tpr_at_5fpr": 3.82
+      }
+    },
+    "2. Reviewer Q3 (TalkVid in Uncond. Calib-Only)": {
+      "talkvid300_vs_mvad_fr240": {
+        "auroc": 53.7,
+        "ci95": [
+          48.68,
+          58.38
+        ],
+        "ap": 51.16,
+        "fpr95": 93.0,
+        "eer": 49.25,
+        "tpr_at_5fpr": 12.5
+      },
+      "talkvid300_vs_klingavatar": {
+        "auroc": 46.96,
+        "ci95": [
+          40.95,
+          53.03
+        ],
+        "ap": 27.59,
+        "fpr95": 97.67,
+        "eer": 53.5,
+        "tpr_at_5fpr": 3.33
+      },
+      "talkvid300_vs_wan21": {
+        "auroc": 50.0,
+        "ci95": [
+          50.0,
+          50.0
+        ],
+        "ap": NaN,
+        "fpr95": NaN,
+        "eer": 100.0,
+        "tpr_at_5fpr": 0.0
+      },
+      "humoset200_vs_mvad_fr240": {
+        "auroc": 32.02,
+        "ci95": [
+          26.98,
+          37.19
+        ],
+        "ap": 48.3,
+        "fpr95": 99.5,
+        "eer": 65.46,
+        "tpr_at_5fpr": 7.92
+      },
+      "humoset200_vs_hunyuan22": {
+        "auroc": 41.32,
+        "ci95": [
+          28.45,
+          54.02
+        ],
+        "ap": 8.9,
+        "fpr95": 95.5,
+        "eer": 54.77,
+        "tpr_at_5fpr": 4.55
+      },
+      "lavdf160_vs_mvad_fr240": {
+        "auroc": 13.02,
+        "ci95": [
+          9.57,
+          16.57
+        ],
+        "ap": 43.05,
+        "fpr95": 100.0,
+        "eer": 81.25,
+        "tpr_at_5fpr": 2.5
+      },
+      "pooled_660_portraits_vs_262_avatars": {
+        "auroc": 37.96,
+        "ci95": [
+          34.37,
+          41.99
+        ],
+        "ap": 23.79,
+        "fpr95": 96.67,
+        "eer": 59.96,
+        "tpr_at_5fpr": 3.82
+      }
+    },
+    "3. Naive Global Pool (+TalkVid Uncond. Fit+Cal)": {
+      "talkvid300_vs_mvad_fr240": {
+        "auroc": 62.33,
+        "ci95": [
+          57.63,
+          66.95
+        ],
+        "ap": 60.31,
+        "fpr95": 87.0,
+        "eer": 43.33,
+        "tpr_at_5fpr": 21.25
+      },
+      "talkvid300_vs_klingavatar": {
+        "auroc": 57.27,
+        "ci95": [
+          51.42,
+          63.44
+        ],
+        "ap": 34.96,
+        "fpr95": 87.0,
+        "eer": 45.0,
+        "tpr_at_5fpr": 10.0
+      },
+      "talkvid300_vs_wan21": {
+        "auroc": 50.0,
+        "ci95": [
+          50.0,
+          50.0
+        ],
+        "ap": NaN,
+        "fpr95": NaN,
+        "eer": 100.0,
+        "tpr_at_5fpr": 0.0
+      },
+      "humoset200_vs_mvad_fr240": {
+        "auroc": 26.58,
+        "ci95": [
+          21.99,
+          31.32
+        ],
+        "ap": 45.24,
+        "fpr95": 100.0,
+        "eer": 69.08,
+        "tpr_at_5fpr": 4.58
+      },
+      "humoset200_vs_hunyuan22": {
+        "auroc": 41.0,
+        "ci95": [
+          29.48,
+          52.62
+        ],
+        "ap": 8.46,
+        "fpr95": 92.0,
+        "eer": 59.05,
+        "tpr_at_5fpr": 0.0
+      },
+      "lavdf160_vs_mvad_fr240": {
+        "auroc": 7.39,
+        "ci95": [
+          4.81,
+          9.97
+        ],
+        "ap": 40.55,
+        "fpr95": 100.0,
+        "eer": 86.98,
+        "tpr_at_5fpr": 0.42
+      },
+      "pooled_660_portraits_vs_262_avatars": {
+        "auroc": 39.36,
+        "ci95": [
+          35.47,
+          43.18
+        ],
+        "ap": 22.99,
+        "fpr95": 94.09,
+        "eer": 59.13,
+        "tpr_at_5fpr": 1.91
+      }
+    },
+    "4. Ours v6-Mode A1 (PIT Dual-Regime World+Probes, w=1, NO kNN, 0-Fake!)": {
+      "talkvid300_vs_mvad_fr240": {
+        "auroc": 53.03,
+        "ci95": [
+          48.16,
+          57.7
+        ],
+        "ap": 54.13,
+        "fpr95": 92.33,
+        "eer": 48.33,
+        "tpr_at_5fpr": 13.33
+      },
+      "talkvid300_vs_klingavatar": {
+        "auroc": 42.77,
+        "ci95": [
+          36.85,
+          48.85
+        ],
+        "ap": 27.71,
+        "fpr95": 94.33,
+        "eer": 56.67,
+        "tpr_at_5fpr": 4.17
+      },
+      "talkvid300_vs_wan21": {
+        "auroc": 50.0,
+        "ci95": [
+          50.0,
+          50.0
+        ],
+        "ap": NaN,
+        "fpr95": NaN,
+        "eer": 100.0,
+        "tpr_at_5fpr": 0.0
+      },
+      "humoset200_vs_mvad_fr240": {
+        "auroc": 25.08,
+        "ci95": [
+          20.48,
+          29.74
+        ],
+        "ap": 41.96,
+        "fpr95": 99.5,
+        "eer": 69.54,
+        "tpr_at_5fpr": 2.92
+      },
+      "humoset200_vs_hunyuan22": {
+        "auroc": 53.83,
+        "ci95": [
+          40.75,
+          65.97
+        ],
+        "ap": 11.77,
+        "fpr95": 83.0,
+        "eer": 50.0,
+        "tpr_at_5fpr": 9.09
+      },
+      "lavdf160_vs_mvad_fr240": {
+        "auroc": 15.86,
+        "ci95": [
+          12.32,
+          19.97
+        ],
+        "ap": 43.56,
+        "fpr95": 100.0,
+        "eer": 76.98,
+        "tpr_at_5fpr": 1.25
+      },
+      "pooled_660_portraits_vs_262_avatars": {
+        "auroc": 38.03,
+        "ci95": [
+          33.91,
+          42.26
+        ],
+        "ap": 23.57,
+        "fpr95": 96.21,
+        "eer": 59.47,
+        "tpr_at_5fpr": 4.96
+      }
+    },
+    "5. Ours v6-Mode A2 (PIT Dual-Regime Full +MixedBank kNN, w=1, 0-Fake!)": {
+      "talkvid300_vs_mvad_fr240": {
+        "auroc": 58.82,
+        "ci95": [
+          54.01,
+          63.7
+        ],
+        "ap": 56.84,
+        "fpr95": 91.67,
+        "eer": 42.96,
+        "tpr_at_5fpr": 11.67
+      },
+      "talkvid300_vs_klingavatar": {
+        "auroc": 49.4,
+        "ci95": [
+          43.63,
+          55.24
+        ],
+        "ap": 30.75,
+        "fpr95": 95.0,
+        "eer": 50.0,
+        "tpr_at_5fpr": 4.17
+      },
+      "talkvid300_vs_wan21": {
+        "auroc": 50.0,
+        "ci95": [
+          50.0,
+          50.0
+        ],
+        "ap": NaN,
+        "fpr95": NaN,
+        "eer": 100.0,
+        "tpr_at_5fpr": 0.0
+      },
+      "humoset200_vs_mvad_fr240": {
+        "auroc": 27.09,
+        "ci95": [
+          22.49,
+          32.01
+        ],
+        "ap": 42.41,
+        "fpr95": 99.0,
+        "eer": 66.58,
+        "tpr_at_5fpr": 3.75
+      },
+      "humoset200_vs_hunyuan22": {
+        "auroc": 66.6,
+        "ci95": [
+          54.25,
+          78.41
+        ],
+        "ap": 17.39,
+        "fpr95": 76.5,
+        "eer": 37.43,
+        "tpr_at_5fpr": 9.09
+      },
+      "lavdf160_vs_mvad_fr240": {
+        "auroc": 6.43,
+        "ci95": [
+          4.11,
+          9.23
+        ],
+        "ap": 40.5,
+        "fpr95": 100.0,
+        "eer": 88.75,
+        "tpr_at_5fpr": 0.83
+      },
+      "pooled_660_portraits_vs_262_avatars": {
+        "auroc": 39.22,
+        "ci95": [
+          35.35,
+          43.12
+        ],
+        "ap": 22.94,
+        "fpr95": 95.91,
+        "eer": 56.5,
+        "tpr_at_5fpr": 4.2
+      }
+    },
+    "6. Ours v6-Mode B  (PIT Dual-Regime MVAD-Dev Locked Weights)": {
+      "talkvid300_vs_mvad_fr240": {
+        "auroc": 59.45,
+        "ci95": [
+          54.57,
+          64.29
+        ],
+        "ap": 57.88,
+        "fpr95": 91.0,
+        "eer": 42.96,
+        "tpr_at_5fpr": 15.0
+      },
+      "talkvid300_vs_klingavatar": {
+        "auroc": 50.03,
+        "ci95": [
+          44.1,
+          56.02
+        ],
+        "ap": 31.79,
+        "fpr95": 95.33,
+        "eer": 50.75,
+        "tpr_at_5fpr": 7.5
+      },
+      "talkvid300_vs_wan21": {
+        "auroc": 50.0,
+        "ci95": [
+          50.0,
+          50.0
+        ],
+        "ap": NaN,
+        "fpr95": NaN,
+        "eer": 100.0,
+        "tpr_at_5fpr": 0.0
+      },
+      "humoset200_vs_mvad_fr240": {
+        "auroc": 27.59,
+        "ci95": [
+          22.85,
+          32.58
+        ],
+        "ap": 42.86,
+        "fpr95": 99.0,
+        "eer": 66.58,
+        "tpr_at_5fpr": 4.17
+      },
+      "humoset200_vs_hunyuan22": {
+        "auroc": 68.39,
+        "ci95": [
+          55.66,
+          80.22
+        ],
+        "ap": 19.45,
+        "fpr95": 79.5,
+        "eer": 36.43,
+        "tpr_at_5fpr": 13.64
+      },
+      "lavdf160_vs_mvad_fr240": {
+        "auroc": 6.57,
+        "ci95": [
+          4.25,
+          9.27
+        ],
+        "ap": 40.19,
+        "fpr95": 100.0,
+        "eer": 88.23,
+        "tpr_at_5fpr": 0.42
+      },
+      "pooled_660_portraits_vs_262_avatars": {
+        "auroc": 39.63,
+        "ci95": [
+          35.77,
+          43.46
+        ],
+        "ap": 22.78,
+        "fpr95": 95.61,
+        "eer": 55.32,
+        "tpr_at_5fpr": 2.67
+      }
+    },
+    "AVAD_SyncNet_SelfSup": {
+      "talkvid300_vs_mvad_fr240": {
+        "auroc": 51.15,
+        "ci95": [
+          46.39,
+          55.92
+        ],
+        "ap": 46.1,
+        "fpr95": 91.67,
+        "eer": 48.71,
+        "tpr_at_5fpr": 4.17
+      },
+      "talkvid300_vs_klingavatar": {
+        "auroc": 45.26,
+        "ci95": [
+          39.59,
+          51.11
+        ],
+        "ap": 26.87,
+        "fpr95": 93.67,
+        "eer": 53.33,
+        "tpr_at_5fpr": 4.17
+      },
+      "talkvid300_vs_wan21": {
+        "auroc": 50.0,
+        "ci95": [
+          50.0,
+          50.0
+        ],
+        "ap": NaN,
+        "fpr95": NaN,
+        "eer": 100.0,
+        "tpr_at_5fpr": 0.0
+      },
+      "humoset200_vs_mvad_fr240": {
+        "auroc": 42.13,
+        "ci95": [
+          36.88,
+          47.69
+        ],
+        "ap": 50.34,
+        "fpr95": 96.0,
+        "eer": 55.92,
+        "tpr_at_5fpr": 2.92
+      },
+      "humoset200_vs_hunyuan22": {
+        "auroc": 45.59,
+        "ci95": [
+          30.84,
+          60.43
+        ],
+        "ap": 16.44,
+        "fpr95": 91.0,
+        "eer": 59.05,
+        "tpr_at_5fpr": 9.09
+      },
+      "lavdf160_vs_mvad_fr240": {
+        "auroc": 39.46,
+        "ci95": [
+          33.86,
+          45.42
+        ],
+        "ap": 54.14,
+        "fpr95": 97.5,
+        "eer": 59.27,
+        "tpr_at_5fpr": 2.92
+      },
+      "pooled_660_portraits_vs_262_avatars": {
+        "auroc": 45.83,
+        "ci95": [
+          41.63,
+          49.93
+        ],
+        "ap": 27.41,
+        "fpr95": 94.39,
+        "eer": 53.46,
+        "tpr_at_5fpr": 4.2
+      }
+    }
+  },
+  "table_p0_3_mvad_official_and_crf23": {
+    "official_mvad_1616": {
+      "methods": {
+        "1. Old v5 (Open-Cal Only, No TalkVid)": {
+          "Overall": {
+            "auroc": 78.79,
+            "ci95": [
+              76.26,
+              81.11
+            ],
+            "ap": 87.26,
+            "fpr95": 67.4,
+            "eer": 28.59,
+            "tpr_at_5fpr": 25.36
+          },
+          "F-F": {
+            "auroc": 80.25,
+            "ci95": [
+              77.51,
+              82.8
+            ],
+            "ap": 79.26,
+            "fpr95": 71.2,
+            "eer": 25.98,
+            "tpr_at_5fpr": 32.17
+          },
+          "R-F": {
+            "auroc": 80.36,
+            "ci95": [
+              77.49,
+              83.29
+            ],
+            "ap": 69.92,
+            "fpr95": 60.8,
+            "eer": 27.21,
+            "tpr_at_5fpr": 22.78
+          },
+          "F-R": {
+            "auroc": 73.3,
+            "ci95": [
+              69.29,
+              76.75
+            ],
+            "ap": 51.53,
+            "fpr95": 67.4,
+            "eer": 34.59,
+            "tpr_at_5fpr": 14.58
+          }
+        },
+        "2. Reviewer Q3 (TalkVid in Uncond. Calib-Only)": {
+          "Overall": {
+            "auroc": 76.39,
+            "ci95": [
+              73.82,
+              78.76
+            ],
+            "ap": 87.09,
+            "fpr95": 79.2,
+            "eer": 30.39,
+            "tpr_at_5fpr": 32.44
+          },
+          "F-F": {
+            "auroc": 81.34,
+            "ci95": [
+              78.53,
+              83.94
+            ],
+            "ap": 81.33,
+            "fpr95": 77.4,
+            "eer": 25.39,
+            "tpr_at_5fpr": 41.09
+          },
+          "R-F": {
+            "auroc": 82.78,
+            "ci95": [
+              80.07,
+              85.37
+            ],
+            "ap": 73.72,
+            "fpr95": 53.0,
+            "eer": 25.34,
+            "tpr_at_5fpr": 31.67
+          },
+          "F-R": {
+            "auroc": 56.18,
+            "ci95": [
+              51.43,
+              60.58
+            ],
+            "ap": 40.32,
+            "fpr95": 86.4,
+            "eer": 48.37,
+            "tpr_at_5fpr": 15.0
+          }
+        },
+        "3. Naive Global Pool (+TalkVid Uncond. Fit+Cal)": {
+          "Overall": {
+            "auroc": 64.74,
+            "ci95": [
+              62.01,
+              67.37
+            ],
+            "ap": 81.04,
+            "fpr95": 100.0,
+            "eer": 37.24,
+            "tpr_at_5fpr": 16.67
+          },
+          "F-F": {
+            "auroc": 75.71,
+            "ci95": [
+              72.66,
+              78.75
+            ],
+            "ap": 74.9,
+            "fpr95": 79.2,
+            "eer": 30.02,
+            "tpr_at_5fpr": 22.09
+          },
+          "R-F": {
+            "auroc": 73.56,
+            "ci95": [
+              69.93,
+              77.14
+            ],
+            "ap": 62.62,
+            "fpr95": 69.6,
+            "eer": 33.03,
+            "tpr_at_5fpr": 15.28
+          },
+          "F-R": {
+            "auroc": 27.94,
+            "ci95": [
+              23.46,
+              32.58
+            ],
+            "ap": 26.9,
+            "fpr95": 100.0,
+            "eer": 67.96,
+            "tpr_at_5fpr": 7.08
+          }
+        },
+        "4. Ours v6-Mode A1 (PIT Dual-Regime World+Probes, w=1, NO kNN, 0-Fake!)": {
+          "Overall": {
+            "auroc": 63.83,
+            "ci95": [
+              60.8,
+              67.05
+            ],
+            "ap": 74.82,
+            "fpr95": 83.0,
+            "eer": 37.81,
+            "tpr_at_5fpr": 3.05
+          },
+          "F-F": {
+            "auroc": 69.99,
+            "ci95": [
+              66.79,
+              73.33
+            ],
+            "ap": 63.57,
+            "fpr95": 77.4,
+            "eer": 33.76,
+            "tpr_at_5fpr": 5.43
+          },
+          "R-F": {
+            "auroc": 65.76,
+            "ci95": [
+              62.35,
+              69.25
+            ],
+            "ap": 49.02,
+            "fpr95": 74.4,
+            "eer": 36.63,
+            "tpr_at_5fpr": 1.67
+          },
+          "F-R": {
+            "auroc": 47.72,
+            "ci95": [
+              43.51,
+              52.26
+            ],
+            "ap": 29.78,
+            "fpr95": 89.0,
+            "eer": 52.45,
+            "tpr_at_5fpr": 0.0
+          }
+        },
+        "5. Ours v6-Mode A2 (PIT Dual-Regime Full +MixedBank kNN, w=1, 0-Fake!)": {
+          "Overall": {
+            "auroc": 63.76,
+            "ci95": [
+              60.57,
+              67.28
+            ],
+            "ap": 74.37,
+            "fpr95": 82.8,
+            "eer": 36.39,
+            "tpr_at_5fpr": 4.12
+          },
+          "F-F": {
+            "auroc": 68.7,
+            "ci95": [
+              65.47,
+              72.03
+            ],
+            "ap": 62.64,
+            "fpr95": 77.8,
+            "eer": 33.17,
+            "tpr_at_5fpr": 7.17
+          },
+          "R-F": {
+            "auroc": 65.41,
+            "ci95": [
+              61.83,
+              69.01
+            ],
+            "ap": 48.51,
+            "fpr95": 68.4,
+            "eer": 35.82,
+            "tpr_at_5fpr": 2.22
+          },
+          "F-R": {
+            "auroc": 50.68,
+            "ci95": [
+              46.41,
+              54.93
+            ],
+            "ap": 30.69,
+            "fpr95": 90.6,
+            "eer": 47.04,
+            "tpr_at_5fpr": 0.42
+          }
+        },
+        "6. Ours v6-Mode B  (PIT Dual-Regime MVAD-Dev Locked Weights)": {
+          "Overall": {
+            "auroc": 63.66,
+            "ci95": [
+              60.44,
+              67.12
+            ],
+            "ap": 74.23,
+            "fpr95": 83.2,
+            "eer": 36.81,
+            "tpr_at_5fpr": 3.85
+          },
+          "F-F": {
+            "auroc": 68.2,
+            "ci95": [
+              64.85,
+              71.54
+            ],
+            "ap": 62.02,
+            "fpr95": 81.4,
+            "eer": 33.17,
+            "tpr_at_5fpr": 6.4
+          },
+          "R-F": {
+            "auroc": 66.56,
+            "ci95": [
+              63.03,
+              70.02
+            ],
+            "ap": 49.34,
+            "fpr95": 64.8,
+            "eer": 35.34,
+            "tpr_at_5fpr": 2.5
+          },
+          "F-R": {
+            "auroc": 49.54,
+            "ci95": [
+              45.28,
+              53.81
+            ],
+            "ap": 30.2,
+            "fpr95": 89.2,
+            "eer": 48.37,
+            "tpr_at_5fpr": 0.42
+          }
+        },
+        "AVAD_SyncNet_SelfSup": {
+          "Overall": {
+            "auroc": 43.81,
+            "ci95": [
+              40.87,
+              46.69
+            ],
+            "ap": 65.04,
+            "fpr95": 97.4,
+            "eer": 54.82,
+            "tpr_at_5fpr": 3.49
+          },
+          "F-F": {
+            "auroc": 44.48,
+            "ci95": [
+              41.31,
+              47.97
+            ],
+            "ap": 47.58,
+            "fpr95": 96.6,
+            "eer": 54.82,
+            "tpr_at_5fpr": 4.26
+          },
+          "R-F": {
+            "auroc": 47.87,
+            "ci95": [
+              43.91,
+              51.72
+            ],
+            "ap": 39.55,
+            "fpr95": 97.0,
+            "eer": 51.63,
+            "tpr_at_5fpr": 3.33
+          },
+          "F-R": {
+            "auroc": 36.26,
+            "ci95": [
+              32.12,
+              40.86
+            ],
+            "ap": 25.13,
+            "fpr95": 97.6,
+            "eer": 59.9,
+            "tpr_at_5fpr": 2.08
+          }
+        }
+      },
+      "per_generator_mode_A2": {
+        "FoleyCrafter": {
+          "auroc": 68.01,
+          "ci95": [
+            63.84,
+            72.05
+          ],
+          "ap": 26.97,
+          "fpr95": 59.2,
+          "eer": 33.37,
+          "tpr_at_5fpr": 3.33
+        },
+        "HunyuanFoley": {
+          "auroc": 60.22,
+          "ci95": [
+            55.39,
+            64.84
+          ],
+          "ap": 21.59,
+          "fpr95": 74.0,
+          "eer": 40.82,
+          "tpr_at_5fpr": 0.0
+        },
+        "Kling3.0": {
+          "auroc": 62.95,
+          "ci95": [
+            57.3,
+            68.37
+          ],
+          "ap": 29.65,
+          "fpr95": 83.8,
+          "eer": 37.45,
+          "tpr_at_5fpr": 11.67
+        },
+        "KlingAvatar": {
+          "auroc": 43.09,
+          "ci95": [
+            38.08,
+            48.32
+          ],
+          "ap": 16.02,
+          "fpr95": 91.2,
+          "eer": 54.18,
+          "tpr_at_5fpr": 0.0
+        },
+        "MMAudio": {
+          "auroc": 68.01,
+          "ci95": [
+            63.65,
+            71.89
+          ],
+          "ap": 26.28,
+          "fpr95": 59.4,
+          "eer": 33.37,
+          "tpr_at_5fpr": 3.33
+        },
+        "Seedance2.0": {
+          "auroc": 75.76,
+          "ci95": [
+            71.93,
+            79.46
+          ],
+          "ap": 32.93,
+          "fpr95": 42.4,
+          "eer": 29.63,
+          "tpr_at_5fpr": 5.93
+        },
+        "Sora2": {
+          "auroc": 59.99,
+          "ci95": [
+            54.93,
+            65.11
+          ],
+          "ap": 22.53,
+          "fpr95": 83.8,
+          "eer": 41.19,
+          "tpr_at_5fpr": 5.04
+        },
+        "Veo3": {
+          "auroc": 67.84,
+          "ci95": [
+            61.0,
+            74.14
+          ],
+          "ap": 11.18,
+          "fpr95": 70.4,
+          "eer": 35.85,
+          "tpr_at_5fpr": 7.69
+        },
+        "Wan2.1_A2V": {
+          "auroc": 58.26,
+          "ci95": [
+            52.9,
+            63.25
+          ],
+          "ap": 21.43,
+          "fpr95": 88.2,
+          "eer": 40.82,
+          "tpr_at_5fpr": 0.83
+        },
+        "Wan2.6": {
+          "auroc": 76.43,
+          "ci95": [
+            72.78,
+            79.92
+          ],
+          "ap": 31.91,
+          "fpr95": 37.6,
+          "eer": 27.55,
+          "tpr_at_5fpr": 5.83
+        }
+      },
+      "per_generator_mode_B": {
+        "FoleyCrafter": {
+          "auroc": 69.51,
+          "ci95": [
+            65.38,
+            73.61
+          ],
+          "ap": 28.0,
+          "fpr95": 57.0,
+          "eer": 34.08,
+          "tpr_at_5fpr": 4.17
+        },
+        "HunyuanFoley": {
+          "auroc": 60.52,
+          "ci95": [
+            55.74,
+            64.73
+          ],
+          "ap": 21.59,
+          "fpr95": 67.4,
+          "eer": 41.02,
+          "tpr_at_5fpr": 0.0
+        },
+        "Kling3.0": {
+          "auroc": 62.81,
+          "ci95": [
+            56.97,
+            68.42
+          ],
+          "ap": 29.62,
+          "fpr95": 87.8,
+          "eer": 36.63,
+          "tpr_at_5fpr": 11.67
+        },
+        "KlingAvatar": {
+          "auroc": 41.85,
+          "ci95": [
+            36.85,
+            46.97
+          ],
+          "ap": 15.74,
+          "fpr95": 93.8,
+          "eer": 54.08,
+          "tpr_at_5fpr": 0.0
+        },
+        "MMAudio": {
+          "auroc": 69.65,
+          "ci95": [
+            65.41,
+            73.44
+          ],
+          "ap": 27.32,
+          "fpr95": 54.0,
+          "eer": 32.45,
+          "tpr_at_5fpr": 3.33
+        },
+        "Seedance2.0": {
+          "auroc": 74.63,
+          "ci95": [
+            70.64,
+            78.39
+          ],
+          "ap": 31.24,
+          "fpr95": 47.6,
+          "eer": 30.55,
+          "tpr_at_5fpr": 5.08
+        },
+        "Sora2": {
+          "auroc": 59.2,
+          "ci95": [
+            54.1,
+            64.43
+          ],
+          "ap": 22.34,
+          "fpr95": 85.6,
+          "eer": 42.01,
+          "tpr_at_5fpr": 5.04
+        },
+        "Veo3": {
+          "auroc": 70.06,
+          "ci95": [
+            63.7,
+            76.17
+          ],
+          "ap": 11.77,
+          "fpr95": 72.8,
+          "eer": 33.37,
+          "tpr_at_5fpr": 7.69
+        },
+        "Wan2.1_A2V": {
+          "auroc": 57.22,
+          "ci95": [
+            51.59,
+            62.33
+          ],
+          "ap": 21.0,
+          "fpr95": 87.8,
+          "eer": 41.02,
+          "tpr_at_5fpr": 0.83
+        },
+        "Wan2.6": {
+          "auroc": 75.59,
+          "ci95": [
+            71.89,
+            79.15
+          ],
+          "ap": 31.14,
+          "fpr95": 42.4,
+          "eer": 29.08,
+          "tpr_at_5fpr": 3.33
+        }
+      }
+    },
+    "crf23_mvad_996": {
+      "methods": {
+        "1. Old v5 (Open-Cal Only, No TalkVid)": {
+          "Overall": {
+            "auroc": 74.3,
+            "ci95": [
+              70.56,
+              78.01
+            ],
+            "ap": 88.49,
+            "fpr95": 76.25,
+            "eer": 30.83,
+            "tpr_at_5fpr": 14.55
+          },
+          "F-F": {
+            "auroc": 77.47,
+            "ci95": [
+              73.6,
+              81.13
+            ],
+            "ap": 82.09,
+            "fpr95": 77.08,
+            "eer": 27.86,
+            "tpr_at_5fpr": 19.66
+          },
+          "R-F": {
+            "auroc": 73.55,
+            "ci95": [
+              69.13,
+              77.75
+            ],
+            "ap": 69.6,
+            "fpr95": 74.17,
+            "eer": 30.42,
+            "tpr_at_5fpr": 11.25
+          },
+          "F-R": {
+            "auroc": 68.36,
+            "ci95": [
+              63.33,
+              72.86
+            ],
+            "ap": 53.73,
+            "fpr95": 72.08,
+            "eer": 36.25,
+            "tpr_at_5fpr": 8.12
+          }
+        },
+        "2. Reviewer Q3 (TalkVid in Uncond. Calib-Only)": {
+          "Overall": {
+            "auroc": 72.03,
+            "ci95": [
+              68.39,
+              75.58
+            ],
+            "ap": 88.23,
+            "fpr95": 84.17,
+            "eer": 32.99,
+            "tpr_at_5fpr": 24.07
+          },
+          "F-F": {
+            "auroc": 78.42,
+            "ci95": [
+              74.63,
+              82.09
+            ],
+            "ap": 83.39,
+            "fpr95": 76.25,
+            "eer": 27.02,
+            "tpr_at_5fpr": 33.43
+          },
+          "R-F": {
+            "auroc": 76.22,
+            "ci95": [
+              71.99,
+              80.18
+            ],
+            "ap": 72.78,
+            "fpr95": 67.08,
+            "eer": 30.42,
+            "tpr_at_5fpr": 18.75
+          },
+          "F-R": {
+            "auroc": 51.53,
+            "ci95": [
+              46.12,
+              56.86
+            ],
+            "ap": 42.63,
+            "fpr95": 95.42,
+            "eer": 50.0,
+            "tpr_at_5fpr": 11.25
+          }
+        },
+        "3. Naive Global Pool (+TalkVid Uncond. Fit+Cal)": {
+          "Overall": {
+            "auroc": 60.64,
+            "ci95": [
+              56.95,
+              64.28
+            ],
+            "ap": 83.37,
+            "fpr95": 99.17,
+            "eer": 40.85,
+            "tpr_at_5fpr": 15.21
+          },
+          "F-F": {
+            "auroc": 73.11,
+            "ci95": [
+              69.18,
+              76.85
+            ],
+            "ap": 78.57,
+            "fpr95": 80.0,
+            "eer": 30.87,
+            "tpr_at_5fpr": 21.63
+          },
+          "R-F": {
+            "auroc": 64.86,
+            "ci95": [
+              60.06,
+              69.22
+            ],
+            "ap": 61.72,
+            "fpr95": 85.0,
+            "eer": 38.33,
+            "tpr_at_5fpr": 11.25
+          },
+          "F-R": {
+            "auroc": 26.57,
+            "ci95": [
+              21.42,
+              31.67
+            ],
+            "ap": 31.64,
+            "fpr95": 100.0,
+            "eer": 68.02,
+            "tpr_at_5fpr": 6.88
+          }
+        },
+        "4. Ours v6-Mode A1 (PIT Dual-Regime World+Probes, w=1, NO kNN, 0-Fake!)": {
+          "Overall": {
+            "auroc": 62.98,
+            "ci95": [
+              58.75,
+              67.16
+            ],
+            "ap": 81.51,
+            "fpr95": 87.92,
+            "eer": 39.16,
+            "tpr_at_5fpr": 5.42
+          },
+          "F-F": {
+            "auroc": 70.72,
+            "ci95": [
+              66.26,
+              75.03
+            ],
+            "ap": 73.48,
+            "fpr95": 80.83,
+            "eer": 33.38,
+            "tpr_at_5fpr": 9.27
+          },
+          "R-F": {
+            "auroc": 63.42,
+            "ci95": [
+              58.14,
+              67.9
+            ],
+            "ap": 56.93,
+            "fpr95": 80.83,
+            "eer": 38.75,
+            "tpr_at_5fpr": 3.33
+          },
+          "F-R": {
+            "auroc": 45.1,
+            "ci95": [
+              39.13,
+              51.33
+            ],
+            "ap": 36.63,
+            "fpr95": 91.25,
+            "eer": 54.27,
+            "tpr_at_5fpr": 0.0
+          }
+        },
+        "5. Ours v6-Mode A2 (PIT Dual-Regime Full +MixedBank kNN, w=1, 0-Fake!)": {
+          "Overall": {
+            "auroc": 65.82,
+            "ci95": [
+              61.34,
+              70.24
+            ],
+            "ap": 81.69,
+            "fpr95": 80.42,
+            "eer": 34.62,
+            "tpr_at_5fpr": 6.48
+          },
+          "F-F": {
+            "auroc": 69.73,
+            "ci95": [
+              65.07,
+              74.27
+            ],
+            "ap": 72.44,
+            "fpr95": 81.25,
+            "eer": 32.54,
+            "tpr_at_5fpr": 11.24
+          },
+          "R-F": {
+            "auroc": 63.01,
+            "ci95": [
+              57.67,
+              67.5
+            ],
+            "ap": 55.74,
+            "fpr95": 78.33,
+            "eer": 36.67,
+            "tpr_at_5fpr": 2.92
+          },
+          "F-R": {
+            "auroc": 61.35,
+            "ci95": [
+              55.51,
+              66.68
+            ],
+            "ap": 43.8,
+            "fpr95": 80.0,
+            "eer": 38.75,
+            "tpr_at_5fpr": 1.25
+          }
+        },
+        "6. Ours v6-Mode B  (PIT Dual-Regime MVAD-Dev Locked Weights)": {
+          "Overall": {
+            "auroc": 66.22,
+            "ci95": [
+              61.57,
+              70.53
+            ],
+            "ap": 81.59,
+            "fpr95": 80.83,
+            "eer": 35.03,
+            "tpr_at_5fpr": 5.69
+          },
+          "F-F": {
+            "auroc": 69.12,
+            "ci95": [
+              64.53,
+              73.59
+            ],
+            "ap": 71.65,
+            "fpr95": 83.33,
+            "eer": 33.24,
+            "tpr_at_5fpr": 10.39
+          },
+          "R-F": {
+            "auroc": 64.88,
+            "ci95": [
+              59.65,
+              69.58
+            ],
+            "ap": 56.66,
+            "fpr95": 77.08,
+            "eer": 35.83,
+            "tpr_at_5fpr": 2.08
+          },
+          "F-R": {
+            "auroc": 61.77,
+            "ci95": [
+              55.91,
+              67.13
+            ],
+            "ap": 44.18,
+            "fpr95": 81.67,
+            "eer": 38.02,
+            "tpr_at_5fpr": 0.62
+          }
+        },
+        "AVAD_SyncNet_SelfSup": {
+          "Overall": {
+            "auroc": 46.23,
+            "ci95": [
+              41.61,
+              50.31
+            ],
+            "ap": 74.62,
+            "fpr95": 97.08,
+            "eer": 51.22,
+            "tpr_at_5fpr": 5.16
+          },
+          "F-F": {
+            "auroc": 45.34,
+            "ci95": [
+              41.09,
+              50.07
+            ],
+            "ap": 58.25,
+            "fpr95": 97.08,
+            "eer": 52.51,
+            "tpr_at_5fpr": 5.62
+          },
+          "R-F": {
+            "auroc": 52.53,
+            "ci95": [
+              47.36,
+              57.8
+            ],
+            "ap": 53.75,
+            "fpr95": 95.83,
+            "eer": 47.08,
+            "tpr_at_5fpr": 7.08
+          },
+          "F-R": {
+            "auroc": 38.74,
+            "ci95": [
+              33.49,
+              44.22
+            ],
+            "ap": 32.65,
+            "fpr95": 97.92,
+            "eer": 54.27,
+            "tpr_at_5fpr": 1.25
+          }
+        }
+      },
+      "per_generator_mode_A2": {
+        "FoleyCrafter": {
+          "auroc": 66.62,
+          "ci95": [
+            59.7,
+            72.47
+          ],
+          "ap": 32.84,
+          "fpr95": 72.08,
+          "eer": 35.21,
+          "tpr_at_5fpr": 3.75
+        },
+        "HunyuanFoley": {
+          "auroc": 55.59,
+          "ci95": [
+            48.52,
+            61.88
+          ],
+          "ap": 26.06,
+          "fpr95": 87.08,
+          "eer": 42.5,
+          "tpr_at_5fpr": 1.25
+        },
+        "Kling3.0": {
+          "auroc": 63.33,
+          "ci95": [
+            55.86,
+            70.14
+          ],
+          "ap": 37.72,
+          "fpr95": 91.25,
+          "eer": 38.75,
+          "tpr_at_5fpr": 12.5
+        },
+        "KlingAvatar": {
+          "auroc": 57.26,
+          "ci95": [
+            50.58,
+            63.61
+          ],
+          "ap": 26.54,
+          "fpr95": 81.67,
+          "eer": 41.25,
+          "tpr_at_5fpr": 0.0
+        },
+        "MMAudio": {
+          "auroc": 66.8,
+          "ci95": [
+            60.43,
+            72.69
+          ],
+          "ap": 33.51,
+          "fpr95": 71.67,
+          "eer": 34.79,
+          "tpr_at_5fpr": 3.75
+        },
+        "Seedance2.0": {
+          "auroc": 78.17,
+          "ci95": [
+            72.81,
+            82.8
+          ],
+          "ap": 43.83,
+          "fpr95": 44.17,
+          "eer": 25.74,
+          "tpr_at_5fpr": 15.38
+        },
+        "Sora2": {
+          "auroc": 59.8,
+          "ci95": [
+            52.35,
+            66.5
+          ],
+          "ap": 30.22,
+          "fpr95": 87.92,
+          "eer": 39.41,
+          "tpr_at_5fpr": 6.33
+        },
+        "Veo3": {
+          "auroc": 68.97,
+          "ci95": [
+            61.1,
+            75.84
+          ],
+          "ap": 22.57,
+          "fpr95": 82.08,
+          "eer": 35.87,
+          "tpr_at_5fpr": 10.26
+        },
+        "Wan2.1_A2V": {
+          "auroc": 65.45,
+          "ci95": [
+            59.32,
+            71.43
+          ],
+          "ap": 31.29,
+          "fpr95": 77.5,
+          "eer": 33.96,
+          "tpr_at_5fpr": 2.5
+        },
+        "Wan2.6": {
+          "auroc": 78.1,
+          "ci95": [
+            72.94,
+            82.77
+          ],
+          "ap": 42.34,
+          "fpr95": 35.42,
+          "eer": 25.0,
+          "tpr_at_5fpr": 11.25
+        }
+      },
+      "per_generator_mode_B": {
+        "FoleyCrafter": {
+          "auroc": 68.49,
+          "ci95": [
+            61.9,
+            74.25
+          ],
+          "ap": 33.83,
+          "fpr95": 70.42,
+          "eer": 33.96,
+          "tpr_at_5fpr": 3.75
+        },
+        "HunyuanFoley": {
+          "auroc": 56.34,
+          "ci95": [
+            49.5,
+            62.59
+          ],
+          "ap": 26.22,
+          "fpr95": 86.67,
+          "eer": 41.25,
+          "tpr_at_5fpr": 0.0
+        },
+        "Kling3.0": {
+          "auroc": 63.1,
+          "ci95": [
+            55.57,
+            69.8
+          ],
+          "ap": 37.03,
+          "fpr95": 87.92,
+          "eer": 37.71,
+          "tpr_at_5fpr": 11.25
+        },
+        "KlingAvatar": {
+          "auroc": 57.62,
+          "ci95": [
+            50.88,
+            64.22
+          ],
+          "ap": 26.84,
+          "fpr95": 83.75,
+          "eer": 41.25,
+          "tpr_at_5fpr": 0.0
+        },
+        "MMAudio": {
+          "auroc": 69.8,
+          "ci95": [
+            63.41,
+            75.39
+          ],
+          "ap": 34.74,
+          "fpr95": 57.5,
+          "eer": 32.5,
+          "tpr_at_5fpr": 2.5
+        },
+        "Seedance2.0": {
+          "auroc": 77.31,
+          "ci95": [
+            71.88,
+            81.99
+          ],
+          "ap": 41.74,
+          "fpr95": 45.0,
+          "eer": 27.21,
+          "tpr_at_5fpr": 12.82
+        },
+        "Sora2": {
+          "auroc": 58.25,
+          "ci95": [
+            50.92,
+            64.91
+          ],
+          "ap": 29.65,
+          "fpr95": 88.33,
+          "eer": 41.72,
+          "tpr_at_5fpr": 7.59
+        },
+        "Veo3": {
+          "auroc": 71.44,
+          "ci95": [
+            64.1,
+            77.68
+          ],
+          "ap": 23.73,
+          "fpr95": 80.0,
+          "eer": 33.33,
+          "tpr_at_5fpr": 10.26
+        },
+        "Wan2.1_A2V": {
+          "auroc": 65.92,
+          "ci95": [
+            59.67,
+            72.0
+          ],
+          "ap": 31.69,
+          "fpr95": 80.42,
+          "eer": 33.96,
+          "tpr_at_5fpr": 1.25
+        },
+        "Wan2.6": {
+          "auroc": 76.77,
+          "ci95": [
+            71.36,
+            81.64
+          ],
+          "ap": 40.53,
+          "fpr95": 42.5,
+          "eer": 26.46,
+          "tpr_at_5fpr": 10.0
+        }
+      }
+    }
+  },
+  "table_p0_4_unseen2026_and_lavdf": {
+    "unseen2026": {
+      "4. Ours v6-Mode A1 (PIT Dual-Regime World+Probes, w=1, NO kNN, 0-Fake!)": {
+        "auroc": 71.59,
+        "ci95": [
+          68.82,
+          74.56
+        ],
+        "ap": 53.23,
+        "fpr95": 65.29,
+        "eer": 35.56,
+        "tpr_at_5fpr": 10.9
+      },
+      "5. Ours v6-Mode A2 (PIT Dual-Regime Full +MixedBank kNN, w=1, 0-Fake!)": {
+        "auroc": 70.86,
+        "ci95": [
+          68.13,
+          73.81
+        ],
+        "ap": 55.01,
+        "fpr95": 60.14,
+        "eer": 36.27,
+        "tpr_at_5fpr": 14.22
+      },
+      "6. Ours v6-Mode B  (PIT Dual-Regime MVAD-Dev Locked Weights)": {
+        "auroc": 71.94,
+        "ci95": [
+          69.25,
+          74.87
+        ],
+        "ap": 55.13,
+        "fpr95": 58.14,
+        "eer": 34.66,
+        "tpr_at_5fpr": 10.9
+      }
+    },
+    "lavdf_video": {
+      "4. Ours v6-Mode A1 (PIT Dual-Regime World+Probes, w=1, NO kNN, 0-Fake!)": {
+        "Overall": {
+          "auroc": 67.21,
+          "ci95": [
+            62.43,
+            71.68
+          ],
+          "ap": 86.02,
+          "fpr95": 85.0,
+          "eer": 36.77,
+          "tpr_at_5fpr": 20.83
+        },
+        "F-F": {
+          "auroc": 70.76,
+          "ci95": [
+            65.31,
+            76.24
+          ],
+          "ap": 71.66,
+          "fpr95": 78.12,
+          "eer": 35.0,
+          "tpr_at_5fpr": 23.75
+        },
+        "R-F": {
+          "auroc": 67.94,
+          "ci95": [
+            62.31,
+            73.84
+          ],
+          "ap": 69.47,
+          "fpr95": 81.88,
+          "eer": 36.25,
+          "tpr_at_5fpr": 23.12
+        },
+        "F-R": {
+          "auroc": 62.94,
+          "ci95": [
+            57.26,
+            69.0
+          ],
+          "ap": 64.36,
+          "fpr95": 86.25,
+          "eer": 40.62,
+          "tpr_at_5fpr": 15.62
+        }
+      },
+      "5. Ours v6-Mode A2 (PIT Dual-Regime Full +MixedBank kNN, w=1, 0-Fake!)": {
+        "Overall": {
+          "auroc": 74.18,
+          "ci95": [
+            69.75,
+            78.35
+          ],
+          "ap": 89.43,
+          "fpr95": 89.38,
+          "eer": 30.73,
+          "tpr_at_5fpr": 30.21
+        },
+        "F-F": {
+          "auroc": 77.7,
+          "ci95": [
+            73.04,
+            82.44
+          ],
+          "ap": 78.36,
+          "fpr95": 79.38,
+          "eer": 30.63,
+          "tpr_at_5fpr": 35.62
+        },
+        "R-F": {
+          "auroc": 79.37,
+          "ci95": [
+            74.36,
+            84.01
+          ],
+          "ap": 79.18,
+          "fpr95": 71.88,
+          "eer": 26.88,
+          "tpr_at_5fpr": 33.75
+        },
+        "F-R": {
+          "auroc": 65.46,
+          "ci95": [
+            59.97,
+            71.42
+          ],
+          "ap": 67.65,
+          "fpr95": 95.0,
+          "eer": 35.62,
+          "tpr_at_5fpr": 21.25
+        }
+      },
+      "6. Ours v6-Mode B  (PIT Dual-Regime MVAD-Dev Locked Weights)": {
+        "Overall": {
+          "auroc": 74.43,
+          "ci95": [
+            70.11,
+            78.39
+          ],
+          "ap": 89.57,
+          "fpr95": 88.12,
+          "eer": 30.63,
+          "tpr_at_5fpr": 30.42
+        },
+        "F-F": {
+          "auroc": 77.82,
+          "ci95": [
+            73.1,
+            82.57
+          ],
+          "ap": 78.53,
+          "fpr95": 85.0,
+          "eer": 30.0,
+          "tpr_at_5fpr": 34.38
+        },
+        "R-F": {
+          "auroc": 79.64,
+          "ci95": [
+            74.59,
+            84.35
+          ],
+          "ap": 79.56,
+          "fpr95": 71.88,
+          "eer": 26.25,
+          "tpr_at_5fpr": 34.38
+        },
+        "F-R": {
+          "auroc": 65.83,
+          "ci95": [
+            60.33,
+            71.82
+          ],
+          "ap": 68.05,
+          "fpr95": 94.38,
+          "eer": 36.25,
+          "tpr_at_5fpr": 22.5
+        }
+      }
+    }
+  }
+}

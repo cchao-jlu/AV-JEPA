@@ -1,0 +1,380 @@
+{
+  "n_real": 500,
+  "n_fake": 1116,
+  "ablations": {
+    "1. Raw Uncalibrated AV L2": {
+      "Overall (All Quadrants)": {
+        "auroc": 40.64,
+        "ci95": [
+          37.69,
+          43.47
+        ],
+        "ap": 66.09,
+        "fpr95": 97.2,
+        "n_fake": 1116
+      },
+      "Fake-Video / Fake-Audio (F-F)": {
+        "auroc": 44.99,
+        "ci95": [
+          41.65,
+          48.24
+        ],
+        "ap": 51.63,
+        "fpr95": 97.8,
+        "n_fake": 516
+      },
+      "Real-Video / Fake-Audio (R-F)": {
+        "auroc": 44.49,
+        "ci95": [
+          40.38,
+          48.64
+        ],
+        "ap": 41.22,
+        "fpr95": 96.4,
+        "n_fake": 360
+      },
+      "Fake-Video / Real-Audio (F-R)": {
+        "auroc": 25.54,
+        "ci95": [
+          21.9,
+          29.6
+        ],
+        "ap": 22.06,
+        "fpr95": 96.8,
+        "n_fake": 240
+      }
+    },
+    "2. Heteroscedastic AV Surprise (V<->A)": {
+      "Overall (All Quadrants)": {
+        "auroc": 55.64,
+        "ci95": [
+          52.72,
+          58.51
+        ],
+        "ap": 73.12,
+        "fpr95": 95.4,
+        "n_fake": 1116
+      },
+      "Fake-Video / Fake-Audio (F-F)": {
+        "auroc": 56.82,
+        "ci95": [
+          53.39,
+          60.36
+        ],
+        "ap": 58.09,
+        "fpr95": 98.6,
+        "n_fake": 516
+      },
+      "Real-Video / Fake-Audio (R-F)": {
+        "auroc": 53.14,
+        "ci95": [
+          49.1,
+          57.14
+        ],
+        "ap": 45.29,
+        "fpr95": 94.0,
+        "n_fake": 360
+      },
+      "Fake-Video / Real-Audio (F-R)": {
+        "auroc": 56.85,
+        "ci95": [
+          52.7,
+          61.3
+        ],
+        "ap": 35.33,
+        "fpr95": 89.6,
+        "n_fake": 240
+      }
+    },
+    "3. Intra-Visual World + Curvature (V->V)": {
+      "Overall (All Quadrants)": {
+        "auroc": 54.11,
+        "ci95": [
+          51.19,
+          57.01
+        ],
+        "ap": 71.86,
+        "fpr95": 93.4,
+        "n_fake": 1116
+      },
+      "Fake-Video / Fake-Audio (F-F)": {
+        "auroc": 51.22,
+        "ci95": [
+          47.59,
+          54.71
+        ],
+        "ap": 52.52,
+        "fpr95": 93.4,
+        "n_fake": 516
+      },
+      "Real-Video / Fake-Audio (R-F)": {
+        "auroc": 54.9,
+        "ci95": [
+          51.17,
+          58.9
+        ],
+        "ap": 48.06,
+        "fpr95": 93.8,
+        "n_fake": 360
+      },
+      "Fake-Video / Real-Audio (F-R)": {
+        "auroc": 59.13,
+        "ci95": [
+          55.31,
+          63.18
+        ],
+        "ap": 35.8,
+        "fpr95": 81.6,
+        "n_fake": 240
+      }
+    },
+    "4. Multi-Stream World Surprise (AV + V2V)": {
+      "Overall (All Quadrants)": {
+        "auroc": 56.28,
+        "ci95": [
+          53.36,
+          59.24
+        ],
+        "ap": 73.01,
+        "fpr95": 95.2,
+        "n_fake": 1116
+      },
+      "Fake-Video / Fake-Audio (F-F)": {
+        "auroc": 56.55,
+        "ci95": [
+          53.02,
+          59.9
+        ],
+        "ap": 56.77,
+        "fpr95": 98.2,
+        "n_fake": 516
+      },
+      "Real-Video / Fake-Audio (R-F)": {
+        "auroc": 55.27,
+        "ci95": [
+          51.19,
+          59.35
+        ],
+        "ap": 46.85,
+        "fpr95": 94.8,
+        "n_fake": 360
+      },
+      "Fake-Video / Real-Audio (F-R)": {
+        "auroc": 57.2,
+        "ci95": [
+          53.05,
+          61.7
+        ],
+        "ap": 35.13,
+        "fpr95": 89.8,
+        "n_fake": 240
+      }
+    },
+    "5. 3 Physical Causality Probes Only": {
+      "Overall (All Quadrants)": {
+        "auroc": 54.87,
+        "ci95": [
+          51.8,
+          57.82
+        ],
+        "ap": 72.82,
+        "fpr95": 93.2,
+        "n_fake": 1116
+      },
+      "Fake-Video / Fake-Audio (F-F)": {
+        "auroc": 54.72,
+        "ci95": [
+          51.36,
+          58.07
+        ],
+        "ap": 56.71,
+        "fpr95": 95.2,
+        "n_fake": 516
+      },
+      "Real-Video / Fake-Audio (R-F)": {
+        "auroc": 53.96,
+        "ci95": [
+          49.93,
+          57.72
+        ],
+        "ap": 46.24,
+        "fpr95": 93.2,
+        "n_fake": 360
+      },
+      "Fake-Video / Real-Audio (F-R)": {
+        "auroc": 56.54,
+        "ci95": [
+          52.24,
+          60.63
+        ],
+        "ap": 35.1,
+        "fpr95": 86.8,
+        "n_fake": 240
+      }
+    },
+    "6. Full Causal AV-JEPA (Ours)": {
+      "Overall (All Quadrants)": {
+        "auroc": 57.14,
+        "ci95": [
+          54.16,
+          60.1
+        ],
+        "ap": 73.25,
+        "fpr95": 93.6,
+        "n_fake": 1116
+      },
+      "Fake-Video / Fake-Audio (F-F)": {
+        "auroc": 57.55,
+        "ci95": [
+          54.33,
+          60.97
+        ],
+        "ap": 57.38,
+        "fpr95": 96.8,
+        "n_fake": 516
+      },
+      "Real-Video / Fake-Audio (R-F)": {
+        "auroc": 56.23,
+        "ci95": [
+          52.1,
+          60.23
+        ],
+        "ap": 46.86,
+        "fpr95": 91.4,
+        "n_fake": 360
+      },
+      "Fake-Video / Real-Audio (F-R)": {
+        "auroc": 57.61,
+        "ci95": [
+          53.68,
+          62.0
+        ],
+        "ap": 35.13,
+        "fpr95": 87.8,
+        "n_fake": 240
+      }
+    }
+  },
+  "per_generator": {
+    "FoleyCrafter": {
+      "modality_type": "real_fake",
+      "n_fake": 120,
+      "raw_l2_auroc": 47.55,
+      "causal_av_jepa_auroc": 60.43,
+      "ci95": [
+        54.93,
+        66.42
+      ],
+      "ap": 27.65,
+      "delta_vs_raw_l2": 12.87
+    },
+    "HunyuanFoley": {
+      "modality_type": "real_fake",
+      "n_fake": 120,
+      "raw_l2_auroc": 43.27,
+      "causal_av_jepa_auroc": 49.87,
+      "ci95": [
+        44.77,
+        55.8
+      ],
+      "ap": 18.95,
+      "delta_vs_raw_l2": 6.6
+    },
+    "Kling3.0": {
+      "modality_type": "fake_fake",
+      "n_fake": 120,
+      "raw_l2_auroc": 37.34,
+      "causal_av_jepa_auroc": 50.5,
+      "ci95": [
+        44.89,
+        56.15
+      ],
+      "ap": 18.98,
+      "delta_vs_raw_l2": 13.15
+    },
+    "KlingAvatar": {
+      "modality_type": "fake_real",
+      "n_fake": 120,
+      "raw_l2_auroc": 20.84,
+      "causal_av_jepa_auroc": 59.71,
+      "ci95": [
+        54.72,
+        64.84
+      ],
+      "ap": 22.09,
+      "delta_vs_raw_l2": 38.86
+    },
+    "MMAudio": {
+      "modality_type": "real_fake",
+      "n_fake": 120,
+      "raw_l2_auroc": 42.64,
+      "causal_av_jepa_auroc": 58.4,
+      "ci95": [
+        53.45,
+        63.84
+      ],
+      "ap": 23.61,
+      "delta_vs_raw_l2": 15.76
+    },
+    "Seedance2.0": {
+      "modality_type": "fake_fake",
+      "n_fake": 118,
+      "raw_l2_auroc": 40.78,
+      "causal_av_jepa_auroc": 56.07,
+      "ci95": [
+        49.32,
+        62.25
+      ],
+      "ap": 24.89,
+      "delta_vs_raw_l2": 15.29
+    },
+    "Sora2": {
+      "modality_type": "fake_fake",
+      "n_fake": 119,
+      "raw_l2_auroc": 50.22,
+      "causal_av_jepa_auroc": 58.67,
+      "ci95": [
+        53.18,
+        63.99
+      ],
+      "ap": 22.77,
+      "delta_vs_raw_l2": 8.45
+    },
+    "Veo3": {
+      "modality_type": "fake_fake",
+      "n_fake": 39,
+      "raw_l2_auroc": 37.24,
+      "causal_av_jepa_auroc": 58.93,
+      "ci95": [
+        47.19,
+        68.25
+      ],
+      "ap": 12.16,
+      "delta_vs_raw_l2": 21.69
+    },
+    "Wan2.1_A2V": {
+      "modality_type": "fake_real",
+      "n_fake": 120,
+      "raw_l2_auroc": 30.24,
+      "causal_av_jepa_auroc": 55.5,
+      "ci95": [
+        50.15,
+        60.74
+      ],
+      "ap": 21.14,
+      "delta_vs_raw_l2": 25.26
+    },
+    "Wan2.6": {
+      "modality_type": "fake_fake",
+      "n_fake": 120,
+      "raw_l2_auroc": 54.1,
+      "causal_av_jepa_auroc": 64.5,
+      "ci95": [
+        58.93,
+        70.43
+      ],
+      "ap": 30.98,
+      "delta_vs_raw_l2": 10.41
+    }
+  }
+}
